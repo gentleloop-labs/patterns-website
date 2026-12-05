@@ -24,7 +24,7 @@ related: [what-is-erp-exposure-response-prevention, suds-scale-ocd, contaminatio
 </script>
 
 <p class="lead">
-An exposure hierarchy is a list of situations that trigger your OCD, each rated for how much distress it causes, ordered from most manageable to hardest. It exists to turn the useless instruction "face your fears" into a sequence of specific, achievable steps. In [ERP](/blog/what-is-erp-exposure-response-prevention), building the hierarchy is usually the first real piece of work you and a therapist do together.
+An exposure hierarchy is a list of situations that trigger your OCD, each rated for how much distress it causes, ordered from most manageable to hardest. It exists to turn the useless instruction "face your fears" into a sequence of specific, achievable steps. In <a href="/blog/what-is-erp-exposure-response-prevention">ERP</a>, building the hierarchy is usually the first real piece of work you and a therapist do together.
 </p>
 
 There is a [free hierarchy template below](#hierarchy-tool-title) that sorts your list and flags big jumps. What you type stays on your device.

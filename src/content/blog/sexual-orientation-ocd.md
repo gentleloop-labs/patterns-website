@@ -20,7 +20,7 @@ related: [pure-o-mental-compulsions, relationship-ocd-rocd, reassurance-seeking-
 ---
 
 <p class="lead">
-Sexual orientation OCD, sometimes abbreviated SO-OCD and historically called HOCD, is a presentation of OCD in which the obsessions centre on doubt about one's own sexual orientation. It occurs in people of every orientation - straight, gay, and bisexual - with the content simply reversed. It is not about sexuality. It is about the intolerance of not being able to be certain, and it is treated with [ERP](/blog/what-is-erp-exposure-response-prevention) like any other presentation.
+Sexual orientation OCD, sometimes abbreviated SO-OCD and historically called HOCD, is a presentation of OCD in which the obsessions centre on doubt about one's own sexual orientation. It occurs in people of every orientation - straight, gay, and bisexual - with the content simply reversed. It is not about sexuality. It is about the intolerance of not being able to be certain, and it is treated with <a href="/blog/what-is-erp-exposure-response-prevention">ERP</a> like any other presentation.
 </p>
 
 Two things worth saying at the outset. First, no sexual orientation is a problem, and this article is not about anyone's orientation being a bad outcome - the distress in SO-OCD comes from the doubt itself, in the same way that harm OCD is not about violence being newly bad. Second, the older term HOCD is generally avoided now, because it framed the theme as being about homosexuality rather than about uncertainty, and it did not describe the many people who experience it in the other direction.

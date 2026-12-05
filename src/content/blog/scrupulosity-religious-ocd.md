@@ -20,7 +20,7 @@ related: [reassurance-seeking-ocd, pure-o-mental-compulsions, harm-ocd-intrusive
 ---
 
 <p class="lead">
-Scrupulosity is OCD that attaches to religion or morality. The obsessions concern sin, blasphemy, having offended God, or having acted unethically; the compulsions look like prayer, confession, checking, and reassurance seeking. It is one of the oldest recorded presentations of OCD, and it is treated with [exposure and response prevention](/blog/what-is-erp-exposure-response-prevention) like any other.
+Scrupulosity is OCD that attaches to religion or morality. The obsessions concern sin, blasphemy, having offended God, or having acted unethically; the compulsions look like prayer, confession, checking, and reassurance seeking. It is one of the oldest recorded presentations of OCD, and it is treated with <a href="/blog/what-is-erp-exposure-response-prevention">exposure and response prevention</a> like any other.
 </p>
 
 It is also one of the hardest to recognise from the inside, because the compulsions wear the clothes of virtue.

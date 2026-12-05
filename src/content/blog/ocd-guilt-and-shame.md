@@ -23,7 +23,7 @@ related: [real-event-ocd, scrupulosity-religious-ocd, reassurance-seeking-ocd]
 ---
 
 <p class="lead">
-OCD guilt and shame are intense moral emotions that arrive with an intrusive thought, a doubt, or a sense of responsibility, and then get treated as proof. The feeling is real. It is not evidence that the feared meaning is true. Clinicians generally treat the emotion as part of the [OCD cycle](/ocd) rather than as a verdict to be investigated until it disappears.
+OCD guilt and shame are intense moral emotions that arrive with an intrusive thought, a doubt, or a sense of responsibility, and then get treated as proof. The feeling is real. It is not evidence that the feared meaning is true. Clinicians generally treat the emotion as part of the <a href="/ocd">OCD cycle</a> rather than as a verdict to be investigated until it disappears.
 </p>
 
 This is one of the hardest parts of OCD to see from the inside, because guilt and shame speak in the register of conscience. Arguing with a contamination fear can feel silly. Arguing with a moral alarm feels like becoming a worse person. That is why the feeling is so effective at recruiting rituals.

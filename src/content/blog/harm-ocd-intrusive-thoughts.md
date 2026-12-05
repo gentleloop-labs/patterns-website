@@ -22,7 +22,7 @@ related: [pure-o-mental-compulsions, what-is-erp-exposure-response-prevention, r
 ---
 
 <p class="lead">
-Harm OCD is a presentation of OCD in which the obsessions are unwanted thoughts, images, or urges about hurting someone - very often someone you love. The thoughts are horrifying to the person having them, and that horror is the clearest indicator of what they are. Obsessions are, by definition, unwanted and at odds with your values. Harm OCD is treated with [exposure and response prevention](/blog/what-is-erp-exposure-response-prevention), the same first-line therapy used for OCD generally.
+Harm OCD is a presentation of OCD in which the obsessions are unwanted thoughts, images, or urges about hurting someone - very often someone you love. The thoughts are horrifying to the person having them, and that horror is the clearest indicator of what they are. Obsessions are, by definition, unwanted and at odds with your values. Harm OCD is treated with <a href="/blog/what-is-erp-exposure-response-prevention">exposure and response prevention</a>, the same first-line therapy used for OCD generally.
 </p>
 
 If you are reading this at 3am after searching something you could not say out loud, that search is itself a very typical symptom.

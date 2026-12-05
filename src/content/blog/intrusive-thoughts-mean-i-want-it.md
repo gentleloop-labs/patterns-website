@@ -23,7 +23,7 @@ related: [do-i-have-ocd-or-just-intrusive-thoughts, pure-o-mental-compulsions, h
 ---
 
 <p class="lead">
-Having an intrusive thought does not, by itself, mean you want to do what it describes. A thought can appear without your choosing it, and the [NHS explains](https://www.nhs.uk/mental-health/conditions/obsessive-compulsive-disorder-ocd/symptoms/) that unwanted violent or sexual thoughts do not mean a person will act on them. If you keep examining the thought to prove what you “really want,” though, that search for certainty can become an OCD loop.
+Having an intrusive thought does not, by itself, mean you want to do what it describes. A thought can appear without your choosing it, and the <a href="https://www.nhs.uk/mental-health/conditions/obsessive-compulsive-disorder-ocd/symptoms/">NHS explains</a> that unwanted violent or sexual thoughts do not mean a person will act on them. If you keep examining the thought to prove what you “really want,” though, that search for certainty can become an OCD loop.
 </p>
 
 This article cannot tell a particular reader what they intend or diagnose OCD from one experience. It is about a common question and the responses that can follow it. If you are unsure whether the wider pattern might be OCD, start with [our guide to intrusive thoughts and OCD](/blog/do-i-have-ocd-or-just-intrusive-thoughts).

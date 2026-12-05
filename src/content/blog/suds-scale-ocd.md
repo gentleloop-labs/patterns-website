@@ -24,7 +24,7 @@ related: [how-to-build-an-exposure-hierarchy, what-is-erp-exposure-response-prev
 </script>
 
 <p class="lead">
-SUDS stands for the subjective units of distress scale: a 0 to 10 self-rating of how distressed you feel right now. It is used throughout [ERP](/blog/what-is-erp-exposure-response-prevention) to size up exposures, order a hierarchy, and see what actually happens to your anxiety when you do not perform the compulsion. The scale was introduced by the psychiatrist Joseph Wolpe in 1969 and has been a fixture of exposure therapy ever since.
+SUDS stands for the subjective units of distress scale: a 0 to 10 self-rating of how distressed you feel right now. It is used throughout <a href="/blog/what-is-erp-exposure-response-prevention">ERP</a> to size up exposures, order a hierarchy, and see what actually happens to your anxiety when you do not perform the compulsion. The scale was introduced by the psychiatrist Joseph Wolpe in 1969 and has been a fixture of exposure therapy ever since.
 </p>
 
 The whole value of it is that it is subjective. There is no correct answer, no external calibration, and nothing to get right. It is your own instrument, anchored to your own experience.

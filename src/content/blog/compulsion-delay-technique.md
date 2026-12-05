@@ -20,7 +20,7 @@ related: [reassurance-seeking-ocd, what-is-erp-exposure-response-prevention, the
 ---
 
 <p class="lead">
-Compulsion delay means deliberately putting time between the urge to perform a ritual and performing it. It is not the endpoint of [ERP](/blog/what-is-erp-exposure-response-prevention) - full response prevention is - but it is often the first version of response prevention that a person can actually carry out, and it teaches the single most important fact about an urge: it comes down on its own.
+Compulsion delay means deliberately putting time between the urge to perform a ritual and performing it. It is not the endpoint of <a href="/blog/what-is-erp-exposure-response-prevention">ERP</a> - full response prevention is - but it is often the first version of response prevention that a person can actually carry out, and it teaches the single most important fact about an urge: it comes down on its own.
 </p>
 
 ## Why "just stop doing it" does not work

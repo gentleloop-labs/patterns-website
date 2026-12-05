@@ -20,7 +20,7 @@ related: [pure-o-mental-compulsions, reassurance-seeking-ocd, what-is-erp-exposu
 ---
 
 <p class="lead">
-Relationship OCD, usually shortened to ROCD, is a presentation of OCD in which the obsessions attach to an intimate relationship: whether you really love your partner, whether they are right for you, whether what you feel is genuine. It is not a separate diagnosis - it is OCD with a particular theme - and it is treated with [exposure and response prevention](/blog/what-is-erp-exposure-response-prevention) like any other presentation.
+Relationship OCD, usually shortened to ROCD, is a presentation of OCD in which the obsessions attach to an intimate relationship: whether you really love your partner, whether they are right for you, whether what you feel is genuine. It is not a separate diagnosis - it is OCD with a particular theme - and it is treated with <a href="/blog/what-is-erp-exposure-response-prevention">exposure and response prevention</a> like any other presentation.
 </p>
 
 The cruelty of it is the target. This theme finds the relationship that matters and converts it into a problem that must be solved, permanently, right now.

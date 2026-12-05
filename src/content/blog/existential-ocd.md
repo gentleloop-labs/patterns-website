@@ -23,7 +23,7 @@ related: [pure-o-mental-compulsions, reassurance-seeking-ocd, what-is-erp-exposu
 ---
 
 <p class="lead">
-Existential OCD is OCD that attaches to questions which cannot be answered: what life means, whether anything is real, what happens after death, why there is something rather than nothing. The questions can look like philosophy. The pattern is the [OCD cycle](/ocd): an intrusive doubt, rising distress, mental rituals that try to settle it, brief relief, and the same question back again.
+Existential OCD is OCD that attaches to questions which cannot be answered: what life means, whether anything is real, what happens after death, why there is something rather than nothing. The questions can look like philosophy. The pattern is the <a href="/ocd">OCD cycle</a>: an intrusive doubt, rising distress, mental rituals that try to settle it, brief relief, and the same question back again.
 </p>
 
 Fred Penzel, writing for the International OCD Foundation, put the distinction cleanly. Many people meet these questions and eventually shrug. People with this presentation cannot drop them. That inability is the symptom, not a sign that the question was uniquely profound.
