@@ -74,6 +74,22 @@ Targets are set against the baseline above. They are estimates, not promises: ra
 | `/blog/real-event-ocd` | 1 | 12 | 8.3% | 29.7 | Yes: D9 (not indexed) |
 | `/blog/pure-o-mental-compulsions` | — | 0 | — | — | Yes: D10 |
 | `/blog/doubting-you-have-ocd` | — | 0 | — | — | Inbound link added (D11; not indexed) |
+| `/blog/what-is-a-compulsion-in-ocd` | 0 | 697 | 0% | 24.8 | Link added from it (D4) |
+| `/blog/why-ocd-makes-simple-tasks-take-so-long` | 1 | 22 | 4.5% | 5.9 | Link added from it (D4) |
+| `/blog/hit-and-run-ocd` | 0 | 31 | 0% | 47.9 | Link added from it (D4) |
+| `/blog/do-i-have-ocd-or-just-intrusive-thoughts` | 0 | 12 | 0% | 16.2 | Link added from it (D11) |
+| `/ocd` | 0 | 11 | 0% | 55.2 | D2, D6 |
+| `/cbt` | 0 | 10 | 0% | 12.2 | D2 |
+| `/faq` | 0 | 8 | 0% | 16.1 | D6 |
+| `/privacy` | 0 | 3 | 0% | 26.3 | D12 (policy rewrite) |
+| `/blog/sexual-orientation-ocd` | 0 | 49 | 0% | 10.0 | D15 (lead link fix only) |
+| `/blog/ocd-guilt-and-shame` | 0 | 48 | 0% | 13.5 | D15 |
+| `/blog/harm-ocd-intrusive-thoughts` | 0 | 23 | 0% | 8.9 | D15 |
+| `/blog/intrusive-thoughts-mean-i-want-it` | 0 | 8 | 0% | 36.4 | D15 |
+| `/blog/scrupulosity-religious-ocd` | 0 | 1 | 0% | 1.0 | D15 |
+| `/blog/existential-ocd`, `/blog/relationship-ocd-rocd` | — | 0 | — | — | D15 |
+
+Site totals for the same window: 29 clicks, 3,415 impressions, 0.85% CTR, position 22.8.
 
 ---
 
@@ -95,6 +111,7 @@ Targets are set against the baseline above. They are estimates, not promises: ra
 | D12 | Privacy page: hosting is now Vercel, with a one-line description of what a host processes; "Last updated" 5 Dec 2026 | `src/lib/sections/PrivacyContent.svelte` | Said GitHub Pages | Accuracy | High |
 | D13 | Sitemap `lastmod` set to 2026-12-05 for `/ocd`, `/erp`, `/cbt`, `/faq`, `/privacy` (the only static pages changed) | `src/routes/sitemap.xml/+server.ts` | They still showed 22 Nov | Re-crawl hint | High |
 | D14 | Tests: unit tests for the tool logic and privacy contract (19), and `e2e/free-tools.spec.ts` (6 tests × 3 devices) which checks the tools make **no network request**, store nothing unless "Keep on this device" is ticked, and fit a 360 px screen | `src/lib/tools/tools.test.ts`, `src/lib/components/tools/tools.test.ts`, `e2e/free-tools.spec.ts` | User input is sensitive | Guards the privacy promise | High |
+| D15 | Markdown links inside the `<p class="lead">` HTML block weren't parsed, so 10 posts showed raw `[text](/url)` in their first paragraph, and those links weren't crawlable. They are now `<a>` tags. Found during production verification; it was a pre-existing bug, not introduced by this work | 10 posts in `src/content/blog/` (incl. SUDS, hierarchy, compulsion delay) | Visible on production; also on posts this work didn't otherwise touch | Readability; crawlable links from the intro | High |
 
 ---
 
@@ -133,6 +150,48 @@ Targets are set against the baseline above. They are estimates, not promises: ra
 | B5 | Tag-archive hygiene | If tag pages still get <5 impressions each, consider `noindex, follow` on them | P3 | Low |
 
 ---
+
+## Deployment and measurement record
+
+**Shipped to production on 5 Dec 2026** by pushing to `master`. Vercel's Git integration built and deployed it, and both builds reached Ready.
+
+| Commit | What |
+|---|---|
+| `232f527` | Free on-device SUDS rater and exposure hierarchy template |
+| `49bcfb6` | real-event refresh, `/erp` repositioning, internal links, sitemap `lastmod`, robots comment |
+| `c50982e` | Privacy policy aligned with the implementation |
+| `c5c4e8d` | `bun.lock` synced |
+| `7e1288a` | Audit, action plan, known e2e failures |
+| `088f39b` | Lead-paragraph link rendering fix (D15) |
+
+**Production checks (5 Dec):**
+- Every changed URL returns 200, with `index, follow`, a self-referencing canonical and the new titles.
+- `sitemap.xml` returns 200 with 118 URLs and `lastmod` 2026-12-05 on the changed pages.
+- `robots.txt` allows everything.
+- Both tools were used on production at phone and desktop widths: they produced no network requests, and `localStorage` held only `patterns-theme` until opting in.
+
+**Search Console requests (5 Dec 2026):**
+
+| URL | State before | Request |
+|---|---|---|
+| `/blog/real-event-ocd` | Crawled – currently not indexed (last crawl 2 Nov) | Indexing requested |
+| `/blog/doubting-you-have-ocd` | Crawled – currently not indexed (last crawl 11 Nov) | Indexing requested |
+| `/blog/suds-scale-ocd` | Indexed | Recrawl requested |
+| `/blog/how-to-build-an-exposure-hierarchy` | Indexed | Recrawl requested |
+| `sitemap.xml` | Submitted 11 Aug; last read 5 Dec; Success; 118 discovered | No resubmission needed |
+
+**Change freeze:** no further SEO changes to these pages and no new articles until the 28-day checkpoint, unless something is broken. Otherwise the before/after comparison can't be read.
+
+**Checkpoints.** Compare each page in the per-page baseline using the same GSC view (Pages tab, with the date range set to the period since deploy). GSC data lags about 2 days, so read each checkpoint 2 days after its date.
+
+| Checkpoint | Date | Window to read | What to look at |
+|---|---|---|---|
+| 7 days | 12 Dec 2026 | 6–12 Dec | Indexing status of the two requested URLs; position on the four tool and refresh pages. Too early for CTR conclusions |
+| 14 days | 19 Dec 2026 | 6–19 Dec | Is `real-event-ocd` indexed? If not, look again on the 28-day check; don't re-request |
+| 28 days | 2 Jan 2027 | 6 Dec – 2 Jan | Full comparison with the per-page baseline (clicks, impressions, CTR, position); store referrals vs the same period before. Decide on S1 |
+| 60 days | 3 Feb 2027 | 6 Dec – 3 Feb, compared with the previous 60 days | Targets table; decide what to keep, revert or expand |
+
+Christmas and New Year usually depress search traffic, so judge the 28-day checkpoint on position and CTR more than on raw clicks.
 
 ## Why `real-event-ocd` was dropped, and what changed
 
@@ -184,7 +243,7 @@ If you want a stronger promise, set `"observability": {"logs": {"invocation_logs
 
 | Rank | ID | Item | Why now | Effort |
 |---|---|---|---|---|
-| 1 | R1 | Deploy, then request indexing for `real-event-ocd` and `doubting-you-have-ocd` | Two pages out of the index | 10 min |
+| 1 | R1 | ~~Deploy, then request indexing~~ Done 5 Dec. Check indexing at the 7- and 14-day checkpoints | Two pages out of the index | 5 min |
 | 2 | M1 | Start the weekly store-referral reading | No conversion baseline yet | 15 min/week |
 | 3 | P4 | Check whether `play-rtdn` is deployed; update the policy if so | Policy accuracy | 15 min |
 | 4 | A3 | Outreach for the two free tools (IOCDF resources, OCD-UK, OCD Action, therapists who list worksheets) | The tools are the first assets worth linking to | 2 h/week |
