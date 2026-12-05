@@ -125,6 +125,8 @@ If your first clinician talks only about general stress and does not ask about c
 
 Our guides to [what happens during an OCD assessment](/blog/what-happens-during-an-ocd-assessment) and [finding a therapist who understands ERP](/blog/how-to-find-an-ocd-therapist) explain what the next step can look like without asking you to diagnose yourself first.
 
+If the question has itself become the loop - checking again and again whether you really have OCD at all - see [what if I'm wrong about having OCD?](/blog/doubting-you-have-ocd)
+
 ## What happens if the pattern is OCD?
 
 OCD is treatable. [Exposure and response prevention](/blog/what-is-erp-exposure-response-prevention), usually called ERP, is a form of cognitive behavioral therapy used specifically for OCD. It involves gradually making contact with triggers while changing the compulsive response that keeps the loop going.

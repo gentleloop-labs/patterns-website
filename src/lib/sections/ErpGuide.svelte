@@ -5,9 +5,9 @@
 
 <GuidePage
   icon={Waves}
-  eyebrow="ERP & how Patterns helps"
+  eyebrow="ERP app for OCD"
   title="The urge will pass - even if you don't act on it."
-  intro="Exposure and Response Prevention (ERP) is the most evidence-based therapy for OCD. It works by teaching your brain, through experience rather than reassurance, that anxiety fades on its own. Patterns is built to support that work between sessions."
+  intro="Exposure and Response Prevention (ERP) is the most evidence-based therapy for OCD. It works through experience rather than reassurance: you face a trigger, skip the compulsion, and learn what actually happens. Patterns is an ERP app for OCD, built to support that work between sessions."
   related={[
     { label: 'What is ERP? Plain-English guide', href: '/blog/what-is-erp-exposure-response-prevention' },
     { label: 'How to build an exposure hierarchy', href: '/blog/how-to-build-an-exposure-hierarchy' },
@@ -17,9 +17,10 @@
 >
   <p class="lead">
     Compulsions feel like they bring relief. ERP reveals something the OCD loop hides:
-    if you sit with the discomfort and <em>don't</em> perform the ritual, the anxiety
-    rises, peaks, and then comes down by itself. Do that enough times and the threat
-    your brain attached to the thought quietly loses its power.
+    if you stay with the discomfort and <em>don't</em> perform the ritual, you find out
+    you can tolerate it, and that the feared outcome usually does not arrive. Distress
+    often eases on its own, but the learning counts even on days it does not. Do that
+    enough times and the threat your brain attached to the thought loses its power.
   </p>
 
   <h2>What ERP actually is</h2>
@@ -37,10 +38,12 @@
     <a href="/cbt">CBT for OCD</a>.
   </p>
   <p>
-    The goal isn't to grit your teeth forever. It's <em>habituation</em> and new learning:
-    your nervous system discovers that the feared outcome doesn't arrive, and the alarm
-    stops firing so loudly. ERP is most effective when guided by a trained therapist -
-    Patterns is a companion for that work, not a replacement for it.
+    The goal isn't to grit your teeth forever. Older protocols focused on
+    <em>habituation</em>: staying until anxiety came down. Newer inhibitory-learning
+    approaches focus on what you learn: that the feared outcome often does not arrive,
+    and that you can carry uncertainty without the ritual. Both are in use, and a
+    therapist will have a view on which fits you. ERP is most effective when guided by a
+    trained therapist - Patterns is a companion for that work, not a replacement for it.
   </p>
 
   <h2>Why delaying a compulsion matters</h2>
@@ -62,12 +65,18 @@
       two apart and spot your triggers.
     </li>
     <li>
-      <strong>Rate distress on a 0–10 scale</strong> (clinicians call this SUDS), the same
-      language used in ERP, so you can watch anxiety actually come down over time.
+      <strong>Rate distress on a 0–10 scale</strong> (clinicians call this
+      <a href="/blog/suds-scale-ocd">SUDS</a>), the same language used in ERP, so you can
+      see how your ratings change across weeks.
     </li>
     <li>
       <strong>Use the Compulsion Delay Tool</strong> to pause an urge, ride out the wave,
       and record how it went - turning "I have to" into "I waited, and it passed."
+    </li>
+    <li>
+      <strong>Plan exposures with a hierarchy</strong> (Patterns Pro): list triggers, rate
+      them, and work up one step at a time, as in
+      <a href="/blog/how-to-build-an-exposure-hierarchy">building an exposure hierarchy</a>.
     </li>
     <li>
       <strong>Review your patterns</strong> with charts and history, so progress becomes

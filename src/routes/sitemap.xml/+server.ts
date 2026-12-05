@@ -67,9 +67,9 @@ const staticEntries: Entry[] = [
     ]
   },
   { path: 'get', lastmod: STATIC_LASTMOD, changefreq: 'monthly', priority: '0.9' },
-  { path: 'ocd', lastmod: STATIC_LASTMOD, changefreq: 'monthly', priority: '0.8' },
-  { path: 'erp', lastmod: STATIC_LASTMOD, changefreq: 'monthly', priority: '0.8' },
-  { path: 'cbt', lastmod: STATIC_LASTMOD, changefreq: 'monthly', priority: '0.8' },
+  { path: 'ocd', lastmod: '2026-12-05', changefreq: 'monthly', priority: '0.8' },
+  { path: 'erp', lastmod: '2026-12-05', changefreq: 'monthly', priority: '0.8' },
+  { path: 'cbt', lastmod: '2026-12-05', changefreq: 'monthly', priority: '0.8' },
   { path: 'toolkit', lastmod: STATIC_LASTMOD, changefreq: 'monthly', priority: '0.8' },
   { path: 'learn', lastmod: STATIC_LASTMOD, changefreq: 'weekly', priority: '0.9' },
   {
@@ -85,8 +85,8 @@ const staticEntries: Entry[] = [
     priority: '0.6'
   },
   { path: 'roadmap', lastmod: STATIC_LASTMOD, changefreq: 'monthly', priority: '0.7' },
-  { path: 'faq', lastmod: STATIC_LASTMOD, changefreq: 'monthly', priority: '0.7' },
-  { path: 'privacy', lastmod: STATIC_LASTMOD, changefreq: 'monthly', priority: '0.5' }
+  { path: 'faq', lastmod: '2026-12-05', changefreq: 'monthly', priority: '0.7' },
+  { path: 'privacy', lastmod: '2026-12-05', changefreq: 'monthly', priority: '0.5' }
 ];
 
 /** A collection changes when a post it actually displays is published or updated. */

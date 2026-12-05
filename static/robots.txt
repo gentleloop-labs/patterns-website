@@ -1,8 +1,8 @@
 User-agent: *
 Allow: /
 
-# Internal analytics QA harness. Not linked from anywhere and marked noindex;
-# disallowed here so it never enters an index even if a URL leaks.
-# /dev/ pages are excluded by their noindex response and page metadata.
+# /dev/ (the internal analytics QA harness) is deliberately NOT disallowed here:
+# it is unlinked and served with noindex, and a Disallow would stop crawlers from
+# ever seeing that noindex. e2e/qa-tools.spec.ts guards this.
 
 Sitemap: https://patternsocd.com/sitemap.xml

@@ -91,8 +91,8 @@
   </p>
   <p>
     That awareness is also the foundation of the most evidence-based treatment for OCD:
-    <a href="/erp">Exposure and Response Prevention (ERP)</a>, which gently teaches your
-    brain that the distress fades on its own, without the ritual.
+    <a href="/erp">Exposure and Response Prevention (ERP)</a>, which gently teaches you
+    that you can tolerate the distress without the ritual.
   </p>
 
   <div class="callout">

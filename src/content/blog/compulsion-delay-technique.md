@@ -77,6 +77,8 @@ I did the compulsion anyway that first time. It still counted, because I had see
 
 The part that took longest to fix was the silent version. I would sit out the whole delay looking calm and spend every second of it mentally checking. On paper my delays were getting longer. Nothing was changing, because I had never actually stopped performing the ritual - I had only stopped using my legs to do it.
 
+The [Compulsion Delay tool](/toolkit) in Patterns, the app I build, is a timer for exactly this, with a place to note what happened afterwards. It cannot tell whether you spent the delay mentally checking. Only you can.
+
 ## Sources
 
 - [International OCD Foundation: Exposure and Response Prevention](https://iocdf.org/about-ocd/treatment/erp/)

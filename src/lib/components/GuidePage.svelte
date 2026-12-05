@@ -4,7 +4,10 @@
   import ContentContainer from '$lib/components/ContentContainer.svelte';
   import AnimatedOnScroll from '$lib/components/AnimatedOnScroll.svelte';
   import MedicalDisclaimer from '$lib/components/MedicalDisclaimer.svelte';
+  import StoreLink from '$lib/components/StoreLink.svelte';
+  import BrandIcon from '$lib/components/BrandIcon.svelte';
   import { ArrowRight } from 'lucide-svelte';
+  import { siAppstore, siGoogleplay } from 'simple-icons';
 
   type RelatedLink = { label: string; href: string };
 
@@ -46,6 +49,24 @@
       <div class="disclaimer-wrap">
         <MedicalDisclaimer />
       </div>
+
+      <!-- Product pages used to send readers to /#download first; a direct
+           store hand-off removes a step for people who are ready. -->
+      <section class="cta" aria-labelledby="guide-cta-heading">
+        <h2 id="guide-cta-heading">Practise between sessions, privately</h2>
+        <p>
+          Patterns is a free OCD journal and ERP companion. No account, no cloud sync,
+          and your records stay on your device.
+        </p>
+        <div class="cta-buttons">
+          <StoreLink store="app_store" placement="body" class="store-btn">
+            <BrandIcon icon={siAppstore} size={18} color="#000" /> App Store
+          </StoreLink>
+          <StoreLink store="play_store" placement="body" class="store-btn">
+            <BrandIcon icon={siGoogleplay} size={18} color="#000" /> Google Play
+          </StoreLink>
+        </div>
+      </section>
 
       {#if related.length}
         <nav class="related" aria-label="Related pages">
@@ -211,6 +232,58 @@
   .disclaimer-wrap {
     max-width: 720px;
     margin: 48px auto 0;
+  }
+
+  /* Same treatment as the blog post CTA, so product pages and articles hand
+     off to the stores the same way. */
+  .cta {
+    max-width: 720px;
+    margin: 24px auto 0;
+    padding: 28px;
+    border-radius: 18px;
+    border: 1px solid color-mix(in srgb, var(--border) 50%, transparent);
+    background: var(--bg);
+    text-align: center;
+  }
+
+  .cta h2 {
+    margin: 0;
+    font-size: 22px;
+    line-height: 1.3;
+    color: var(--text);
+  }
+
+  .cta p {
+    margin: 10px auto 0;
+    max-width: 460px;
+    font-size: 15px;
+    line-height: 1.6;
+    color: var(--text-secondary);
+  }
+
+  .cta-buttons {
+    margin: 20px 0 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .cta-buttons :global(.store-btn) {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 11px 20px;
+    border-radius: 12px;
+    background: var(--accent-fill);
+    color: var(--on-accent);
+    font-size: 15px;
+    font-weight: 600;
+    transition: opacity 0.2s;
+  }
+
+  .cta-buttons :global(.store-btn:hover) {
+    opacity: 0.88;
   }
 
   .related {

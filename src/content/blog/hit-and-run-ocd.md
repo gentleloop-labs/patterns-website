@@ -58,7 +58,7 @@ There is no universal number of checks that separates responsible driving from a
 
 ## How ERP approaches driving-related OCD
 
-[Exposure and response prevention (ERP)](/erp) is an established treatment for OCD. The [IOCDF's treatment guide](https://iocdf.org/about-ocd/ocd-treatment-guide/erp/) describes planned, collaborative practice with triggers while reducing the compulsive response. For driving-related fears, a clinician may work on unnecessary route retracing, reassurance requests, mental review, or avoidance, while keeping normal traffic rules and real-world safety obligations in place.
+[Exposure and response prevention (ERP)](/erp) is an established treatment for OCD. The [IOCDF's treatment guide](https://iocdf.org/about-ocd/ocd-treatment-guide/erp/) describes planned, collaborative practice with triggers while reducing the compulsive response. For driving-related fears, a clinician may work on unnecessary route retracing, reassurance requests, [mental review](/blog/mental-review-ocd), or avoidance, while keeping normal traffic rules and real-world safety obligations in place.
 
 That work should be tailored to the person and their driving circumstances. It does not mean distracting yourself on the road, refusing a necessary safety check, or ignoring evidence of a collision. If the fear has made driving difficult, [finding an OCD therapist](/blog/how-to-find-an-ocd-therapist) is a more useful next step than inventing a road exposure on your own.
 

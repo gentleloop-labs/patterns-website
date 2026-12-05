@@ -49,7 +49,7 @@ Look at the process:
 - Is relief brief before another “what if” appears?
 - Are avoidance or rituals taking time away from work, rest, or relationships?
 
-Those questions do not diagnose OCD. They can, however, help you describe the experience to a clinician without collecting a perfect taxonomy of thoughts. Mental review, reassurance seeking, and checking can reappear under many different subjects. Our guide to [mental compulsions](/blog/pure-o-mental-compulsions) explains why some responses are easy to miss.
+Those questions do not diagnose OCD. They can, however, help you describe the experience to a clinician without collecting a perfect taxonomy of thoughts. [Mental review](/blog/mental-review-ocd), reassurance seeking, and checking can reappear under many different subjects. Our guide to [mental compulsions](/blog/pure-o-mental-compulsions) explains why some responses are easy to miss.
 
 ## A new concern is not automatically OCD
 

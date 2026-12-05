@@ -36,7 +36,7 @@ For example, a person worries that they sent an offensive message. They reread i
 
 If you are trying to identify what set a familiar cycle in motion, our guide to [what counts as an OCD trigger](/blog/what-counts-as-an-ocd-trigger) looks at ordinary external and internal cues without asking you to catalog every thought.
 
-The [International OCD Foundation (IOCDF)](https://iocdf.org/about-OCD/) notes that not all repeated behaviour is compulsive. A bedtime routine, religious practice, or careful job-related check can be functional. The same outward action may have a different purpose for someone else, or on a different day.
+The [International OCD Foundation (IOCDF)](https://iocdf.org/about-OCD/) notes that not all repeated behaviour is compulsive. A [bedtime routine](/blog/ocd-and-sleep-bedtime-rituals), religious practice, or careful job-related check can be functional. The same outward action may have a different purpose for someone else, or on a different day.
 
 ## The visible rituals people recognize
 

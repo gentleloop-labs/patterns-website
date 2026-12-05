@@ -1,22 +1,24 @@
 ---
-title: 'Real-Event OCD: When the Obsession Is Something You Did'
-description: Real-event OCD fixates on something that happened. Learn how it differs from ordinary guilt, why mental review persists, and how ERP addresses the cycle.
+title: 'Real-Event OCD: Signs, Examples, and How ERP Helps'
+description: Real-event OCD fixates on something that really happened. See the signs and examples, how it differs from guilt, why reviewing backfires, and how ERP helps.
 date: '2026-08-06'
-updated: '2026-08-06'
+updated: '2026-12-05'
 readingMinutes: 8
 excerpt: Most OCD themes are hypothetical. This one is not, which is why people conclude it cannot be OCD - and why they spend years trying to solve it instead of treating it.
 category: ocd-themes
 contentType: evidence-guide
 tags: [subtypes, intrusive-thoughts, compulsions, erp]
-keywords: 'real event OCD, real-life OCD, OCD about something I did, guilt or OCD, false memory OCD'
+keywords: 'real event OCD, real-life OCD, real event OCD examples, OCD about something I did, guilt or OCD, how to get over real event OCD'
 faq:
   - q: 'Is real-event OCD just guilt?'
     a: 'They overlap, but they behave differently. Ordinary guilt is proportionate, responds to making amends, and fades. Real-event OCD is repetitive, does not resolve with amends or reassurance, comes attached to compulsions such as mental reviewing and confessing, and is driven by an inability to be certain rather than by the act itself.'
   - q: 'How can it be OCD if the event really happened?'
     a: 'OCD is defined by the pattern - an intrusive, repetitive doubt plus a compulsion performed to neutralise it - not by whether the trigger is real. The obsession is usually not the event but the unanswerable question about it: what it means, how bad it was, or whether you remember it correctly.'
+  - q: 'How do you get over real-event OCD?'
+    a: 'Usually not by finally settling what happened. Exposure and response prevention (ERP) works on the loop instead: noticing mental review, confessing, and evidence-checking, and gradually declining to complete them while allowing the question to stay open. It is best done with an OCD-trained therapist. Progress tends to look like the event shrinking back to its ordinary size rather than being resolved.'
   - q: 'Should I confess what I did?'
     a: 'If confession is being used to relieve distress rather than to make a genuine amends, clinicians generally treat it as a compulsion. Whether a real amends is warranted is a separate question, and it is best worked out with a therapist when the OCD is quieter rather than decided during a spike.'
-related: [pure-o-mental-compulsions, scrupulosity-religious-ocd, reassurance-seeking-ocd]
+related: [false-memory-ocd, ocd-guilt-and-shame, compulsive-confessing-ocd]
 ---
 
 <p class="lead">
@@ -27,7 +29,7 @@ This is the presentation people are least likely to identify, because the usual 
 
 ## What it looks like
 
-The trigger is usually something ordinary and long past:
+Real-event OCD is the informal name; you may also see it called real-life OCD. The trigger is usually something ordinary and long past:
 
 - A cruel thing you said as a teenager.
 - A time you were dishonest at work.
@@ -37,6 +39,8 @@ The trigger is usually something ordinary and long past:
 - A time you did not act when you could have.
 
 The event is frequently minor by any external measure, and sometimes it is genuinely regrettable. Neither fact settles anything, because the disorder is not in the event. It is in what happens next.
+
+If the question is instead whether something happened at all - a memory you cannot trust, or a fear that you did something you cannot recall - that is often described as [false memory OCD](/blog/false-memory-ocd). The two overlap, and the loop around them is the same.
 
 ## The obsession is not the event
 
@@ -55,7 +59,7 @@ These are not answerable. Memory is reconstructive, motives are opaque, and mora
 ## The compulsions
 
 - **Mental review.** Replaying the event, in detail, trying to establish exactly what happened and what it meant. This is the dominant compulsion. See [mental compulsions](/blog/pure-o-mental-compulsions).
-- **Confessing.** Telling partners, friends, or therapists, repeatedly, and in escalating detail, to be told it was not that bad. See [reassurance seeking](/blog/reassurance-seeking-ocd).
+- **Confessing.** Telling partners, friends, or therapists, repeatedly, and in escalating detail, to be told it was not that bad. See [compulsive confessing](/blog/compulsive-confessing-ocd) and [reassurance seeking](/blog/reassurance-seeking-ocd).
 - **Seeking evidence.** Checking old messages, photos, or emails. Asking people who were there what they remember.
 - **Comparing.** Reading about what other people have done to establish where yours sits on the scale.
 - **Excessive amends.** Apologising repeatedly, long after it has been accepted, or over-correcting in unrelated situations.
@@ -68,9 +72,9 @@ Two mechanisms compound here.
 
 **The relief mechanism.** Mental review provides brief resolution - a moment of "okay, it was not that bad" - which teaches your brain that the doubt required investigation. The next round arrives faster.
 
-**The memory mechanism.** This one is specific to real-event OCD and it is worth knowing. Repeatedly retrieving a memory does not preserve it. Memory is reconstructive: each retrieval re-encodes the event, and the reconstruction is shaped by your current mood. Reviewing a memory hundreds of times while distressed reliably produces a version that is darker and less accurate than the original.
+**The memory mechanism.** Reviewing does not make a memory feel more certain. It tends to do the opposite. In a series of experiments, Marcel van den Hout and Merel Kindt had people repeatedly check the same thing. Their memory accuracy was unaffected, but their memories became less vivid and less detailed, and their confidence in them fell. That is [memory distrust](/blog/checking-ocd), and checking a past event in your head is the same act turned inward.
 
-So the tool being used to establish what really happened is actively corrupting the record. People often report that the event feels worse and more vivid after years of reviewing than it did at the time. That is not insight arriving. That is what reviewing does.
+Memory is also reconstructive: recalling an event rebuilds it rather than replaying a recording, and how you feel while recalling can colour the version you get. So the tool being used to establish what really happened works against the goal. The more you go over it, the less you trust what you find, and the less you trust it, the more there seems to be to go over. That is not insight arriving. That is what reviewing does.
 
 ## Real-event OCD or ordinary guilt?
 
@@ -84,11 +88,11 @@ The most telling sign: you have already been forgiven, possibly repeatedly, and 
 
 ## How ERP treats it
 
-Treatment does not attempt to establish what really happened or how bad it was. That is the compulsion, and doing it with professional supervision would just make it more expensive.
+[Exposure and response prevention (ERP)](/erp) is the established psychological treatment for OCD, and the [International OCD Foundation's ERP guide](https://iocdf.org/about-ocd/ocd-treatment-guide/erp/) describes it as planned practice with triggers while reducing compulsions. With real-event OCD, treatment does not attempt to establish what really happened or how bad it was. That is the compulsion, and doing it with professional supervision would just make it more expensive.
 
 Instead:
 
-- **Response prevention on the review.** Notice the reviewing beginning and decline to complete it. This is the core work and it is difficult, because reviewing does not feel like a behaviour.
+- **Response prevention on the review.** Notice the reviewing beginning and decline to complete it. This is the core work and it is difficult, because reviewing does not feel like a behaviour. [Delaying the review](/blog/compulsion-delay-technique), even by a few minutes, is a workable first step.
 - **Imaginal exposure to the worst interpretation.** Writing out the version where it was as bad as you fear, and that you are the person that implies, and sitting with it without neutralising.
 - **Stopping the confessing and evidence-gathering.** No checking old messages, no asking people what they remember.
 - **Deliberate uncertainty.** "Maybe it was as bad as I think. Maybe I am a worse person than I want to be. I do not get to know." Uncomfortable on purpose.
@@ -113,6 +117,8 @@ I still think about it occasionally. It is now roughly the size of the thing it 
 ## Sources
 
 - [International OCD Foundation: What is OCD?](https://iocdf.org/about-ocd/)
+- [International OCD Foundation: Exposure and Response Prevention](https://iocdf.org/about-ocd/ocd-treatment-guide/erp/)
+- [van den Hout, M., & Kindt, M. (2003). Repeated checking causes memory distrust. *Behaviour Research and Therapy*, 41(3), 301-316.](https://pubmed.ncbi.nlm.nih.gov/12600401/)
 - Rachman, S. (1997). A cognitive theory of obsessions. *Behaviour Research and Therapy*, 35(9), 793-802.
 - Salkovskis, P. M. (1999). Understanding and treating obsessive-compulsive disorder. *Behaviour Research and Therapy*, 37, S29-S52.
 - Nader, K., & Hardt, O. (2009). A single standard for memory: The case for reconsolidation. *Nature Reviews Neuroscience*, 10(3), 224-234.

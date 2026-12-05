@@ -33,7 +33,7 @@ OCD is not the only reason someone may move slowly. Fatigue, pain, ADHD, depress
 
 Imagine writing an ordinary message. You type it, read it once for clarity, and are ready to send. Then a thought appears: *What if that sentence sounds rude?* You reread it, change a word, reread it again, imagine the recipient's reaction, and check a previous conversation for clues. After sending, you may reopen the chat to make sure you sent the right version.
 
-The message did not require an hour of writing. The hour went into trying to remove the possibility of misunderstanding. On another day, the same loop might attach to a door lock, a shower, a work document, or choosing what to wear.
+The message did not require an hour of writing. The hour went into trying to remove the possibility of misunderstanding. On another day, the same loop might attach to a door lock, a shower, a [work document](/blog/ocd-at-work), or choosing what to wear.
 
 The [NHS description of OCD symptoms](https://www.nhs.uk/mental-health/conditions/obsessive-compulsive-disorder-ocd/symptoms/) includes both visible behaviours, such as checking, and mental acts, such as repeating words or neutralising thoughts. Not all of the extra work can be seen by someone nearby. Our guide to [what counts as a compulsion](/blog/what-is-a-compulsion-in-ocd) explains the role an action can play in the cycle.
 

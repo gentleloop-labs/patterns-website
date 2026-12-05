@@ -100,7 +100,7 @@ This is a review, not an investigation. Write a short summary if it helps, then 
 
 ## What to do when old compulsions return
 
-If you already have a treatment or relapse-prevention plan, return to that plan rather than inventing a harsher one in a frightened moment. It may include contacting your clinician, revisiting a hierarchy, resuming planned practice, or asking a support person to stop participating in reassurance or rituals in an agreed way.
+If you already have a treatment or relapse-prevention plan, return to that plan rather than inventing a harsher one in a frightened moment. It may include contacting your clinician, revisiting an [exposure hierarchy](/blog/how-to-build-an-exposure-hierarchy), resuming planned practice, or asking a support person to stop participating in reassurance or rituals in an agreed way.
 
 A useful restart is usually specific and manageable. For example, someone whose agreed treatment targets repeated checking might practise the ordinary check their clinician helped define, then leave without returning. Someone working on mental rituals might notice the urge to review and redirect attention to the activity in front of them without trying to feel certain first.
 

@@ -37,7 +37,7 @@ export const faqs: FaqItem[] = [
     question: 'What is ERP?',
     group: 'ocd',
     answer:
-      'ERP stands for Exposure and Response Prevention. It involves gradually facing the thoughts and situations that trigger obsessions (exposure) while choosing not to perform the usual compulsion (response prevention). Over time this teaches the brain that anxiety fades on its own, without the ritual.'
+      'ERP stands for Exposure and Response Prevention. It involves gradually facing the thoughts and situations that trigger obsessions (exposure) while choosing not to perform the usual compulsion (response prevention). Over time you learn that you can tolerate the discomfort without the ritual, and that the feared outcome often does not happen.'
   },
   {
     question: 'How does the Compulsion Delay Tool work?',

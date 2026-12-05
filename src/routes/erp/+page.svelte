@@ -7,9 +7,9 @@
     {
       '@context': 'https://schema.org',
       '@type': 'MedicalWebPage',
-      name: 'ERP (Exposure and Response Prevention) & how Patterns helps',
+      name: 'Patterns: an ERP app for OCD (exposure and response prevention)',
       description:
-        'A plain-language guide to ERP, the most evidence-based therapy for OCD - what exposure and response prevention mean, why delaying compulsions works, and how Patterns supports ERP practice between sessions.',
+        'How Patterns supports exposure and response prevention (ERP) for OCD between therapy sessions: logging obsessions and compulsions, rating distress on a 0-10 SUDS scale, delaying compulsions, and planning exposures.',
       url: `${links.site}erp`,
       about: { '@type': 'MedicalCondition', name: 'Obsessive-Compulsive Disorder' },
       isPartOf: { '@type': 'WebSite', name: 'Patterns', url: links.site }
@@ -19,16 +19,16 @@
       '@type': 'BreadcrumbList',
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Home', item: links.site },
-        { '@type': 'ListItem', position: 2, name: 'ERP & how Patterns helps', item: `${links.site}erp` }
+        { '@type': 'ListItem', position: 2, name: 'ERP app for OCD', item: `${links.site}erp` }
       ]
     }
   ];
 </script>
 
 <Seo
-  title="ERP App for OCD - Exposure & Response Prevention | Patterns"
-  description="What is ERP (Exposure and Response Prevention)? Learn how this CBT-based OCD therapy works and how the Patterns ERP app supports your practice between sessions."
-  keywords="erp app, erp app for ocd, exposure response prevention app, erp therapy app, ocd app, cbt app for ocd, compulsion delay tool"
+  title="ERP App for OCD - Track Exposures & Compulsions | Patterns"
+  description="A private ERP app for OCD. Log obsessions and compulsions, rate distress on a 0-10 SUDS scale, delay urges, and plan exposures. Free to start, no account, on-device."
+  keywords="erp app for ocd, erp tracker for ocd, exposure and response prevention app, ocd tracker app, exposure hierarchy app, suds tracker, compulsion delay tool"
   path="erp"
   {jsonLd}
 />
