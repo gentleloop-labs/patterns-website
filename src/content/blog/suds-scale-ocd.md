@@ -1,8 +1,8 @@
 ---
-title: 'SUDS Scale for ERP: How to Rate Distress During Exposure'
-description: The SUDS scale rates distress during ERP. Learn how to anchor a 0-to-10 rating, use it during exposure, and avoid turning the number into a ritual.
+title: 'SUDS Scale for ERP: How to Rate Distress (Free Rater)'
+description: The SUDS scale rates distress during ERP. Anchor your own 0-10 scale with a free, private rater, and keep the number from becoming a ritual.
 date: '2026-08-06'
-updated: '2026-08-06'
+updated: '2026-12-05'
 readingMinutes: 6
 excerpt: A single number, rated in the moment, is what turns an exposure from a bad hour into data you can learn from. Here is how to use the SUDS scale properly.
 category: treatment-erp
@@ -19,11 +19,17 @@ faq:
 related: [how-to-build-an-exposure-hierarchy, what-is-erp-exposure-response-prevention, compulsion-delay-technique]
 ---
 
+<script>
+  import SudsRater from '$lib/components/tools/SudsRater.svelte';
+</script>
+
 <p class="lead">
 SUDS stands for the subjective units of distress scale: a 0 to 10 self-rating of how distressed you feel right now. It is used throughout [ERP](/blog/what-is-erp-exposure-response-prevention) to size up exposures, order a hierarchy, and see what actually happens to your anxiety when you do not perform the compulsion. The scale was introduced by the psychiatrist Joseph Wolpe in 1969 and has been a fixture of exposure therapy ever since.
 </p>
 
 The whole value of it is that it is subjective. There is no correct answer, no external calibration, and nothing to get right. It is your own instrument, anchored to your own experience.
+
+Want to try it? There is a [free SUDS rater below](#suds-tool-title). What you type stays on your device.
 
 ## The 0 to 10 anchors
 
@@ -48,6 +54,8 @@ Anchoring the ends and the middle to real memories, rather than to abstractions,
 </div>
 
 Then personalise it. Pick a specific memory for 3, one for 6, and one for 9, and use those as reference points. "About as bad as the week before my driving test" is a far more reliable anchor than "moderate."
+
+<SudsRater />
 
 ## How SUDS is used in ERP
 
@@ -91,6 +99,8 @@ I resisted rating things for a long time, on the grounds that it seemed like hom
 I had rated the same exposure eleven times. The first was a 7. The last three were 2, 3, 2. I genuinely did not remember it getting easier - the improvement had been gradual enough to be invisible from the inside, and my OCD had quietly rewritten the past to match how I felt that morning.
 
 That is the real argument for the scale. Not precision. Memory. On the days when it feels like nothing has moved, the record is the only thing in the room that is not being edited by your OCD.
+
+If you want somewhere to keep those ratings, [Patterns](/erp), the app I build, lets you rate each logged moment on the same 0 to 10 scale and look back over the history. It is a private record on your phone, not a therapist, and it cannot tell you what the numbers mean.
 
 ## Sources
 

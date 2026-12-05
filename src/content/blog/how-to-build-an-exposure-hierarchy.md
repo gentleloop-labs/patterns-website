@@ -1,8 +1,8 @@
 ---
 title: 'How to Build an Exposure Hierarchy (With Worked Examples)'
-description: An exposure hierarchy turns "face your fears" into a list you can actually climb. Here is how to build one, with two worked examples and the mistakes to avoid.
+description: An exposure hierarchy turns "face your fears" into a list you can climb. Build yours with a free, private template, worked examples and common mistakes.
 date: '2026-08-06'
-updated: '2026-08-06'
+updated: '2026-12-05'
 readingMinutes: 7
 excerpt: 'A hierarchy is the plan that makes ERP possible: your triggers, rated and ordered, so there is always a next rung you can actually reach.'
 category: treatment-erp
@@ -19,9 +19,15 @@ faq:
 related: [what-is-erp-exposure-response-prevention, suds-scale-ocd, contamination-ocd]
 ---
 
+<script>
+  import HierarchyBuilder from '$lib/components/tools/HierarchyBuilder.svelte';
+</script>
+
 <p class="lead">
 An exposure hierarchy is a list of situations that trigger your OCD, each rated for how much distress it causes, ordered from most manageable to hardest. It exists to turn the useless instruction "face your fears" into a sequence of specific, achievable steps. In [ERP](/blog/what-is-erp-exposure-response-prevention), building the hierarchy is usually the first real piece of work you and a therapist do together.
 </p>
+
+There is a [free hierarchy template below](#hierarchy-tool-title) that sorts your list and flags big jumps. What you type stays on your device.
 
 ## Step 1: list the triggers, not the fears
 
@@ -56,6 +62,8 @@ Fill gaps by varying one dimension at a time:
 - **Certainty.** Doing it while you can still see the stove, then from the next room, then after leaving the house.
 - **Audience.** Alone, then with someone who knows, then with someone who does not.
 - **Support.** With the therapist present, then alone.
+
+<HierarchyBuilder />
 
 ## Two worked examples
 
@@ -115,6 +123,8 @@ My first hierarchy was too polite. I wrote items I already half-believed were fi
 The other thing I got wrong was pacing. I wanted to leap from 4 to 8 because the middle rungs felt like a waste of time - like admitting I was not brave enough. I failed the 8, felt terrible, and lost about three weeks. The middle rungs are not a concession. They are the treatment.
 
 The version that finally worked was almost embarrassingly incremental, and it was the one that got me through.
+
+Patterns, the app I build, has an [exposure hierarchy tool](/toolkit) in Patterns Pro for keeping a list like this on your phone. Paper works just as well. What matters is that the list is honest and the steps are small.
 
 ## Sources
 
