@@ -32,7 +32,11 @@
     },
     {
       title: 'Anonymous product analytics',
-      body: 'Share Anonymous Usage Analytics is optional and off by default. If you enable it, Patterns sends a random installation UUID, coarse platform, app version, and a closed set of feature event names, schema versions, and timestamps to a first-party Cloudflare Worker and D1 database. Because every event from one installation carries the same UUID, the events can show which features that installation used and when, for example that a practice session was finished on a given day. It never sends journal entries, intrusive thoughts, obsessions, compulsions, exposures, notes, ratings, Y-BOCS answers, recovery text, price, receipts, transaction identifiers, account identifiers, advertising IDs, device fingerprints, or location. The UUID is random, is not based on your device or an account, and is used only for this service.'
+      body: 'Share Anonymous Usage Analytics is optional and off by default. If you enable it, Patterns sends a random installation UUID, coarse platform, app version, and a closed set of feature event names, schema versions, and timestamps to a first-party Cloudflare Worker and D1 database. Some events also carry a short label from a fixed list: which app feature or screen they came from (for example "exposure_hierarchy" when a Pro feature is tapped, or "journal" when a first activity is completed), or whether loading purchase options succeeded. The server rejects any label not on that list, so it cannot hold free text. Because every event from one installation carries the same UUID, the events can show which features that installation used and when, for example that a practice session was finished on a given day. It never sends journal entries, intrusive thoughts, obsessions, compulsions, exposures, notes, ratings, Y-BOCS answers, recovery text, price, receipts, transaction identifiers, account identifiers, advertising IDs, device fingerprints, or location. The UUID is random, is not based on your device or an account, and is used only for this service.'
+    },
+    {
+      title: 'IP addresses and abuse prevention',
+      body: 'Cloudflare, which runs the analytics service, receives your IP address when the app sends events, as any server does. To stop a single network from flooding the service, the service turns that address into a one-way hash and passes it to Cloudflare\'s rate limiter, which counts requests per 60-second window. Neither your IP address nor that hash is written to the analytics database, and the service\'s own code does not log them. Cloudflare keeps its platform request logs for the service for up to seven days. Patterns does not use them to identify anyone.'
     },
     {
       title: 'Analytics retention and opt-out',
@@ -40,7 +44,7 @@
     },
     {
       title: 'Purchases',
-      body: 'Apple App Store and Google Play process in-app purchases under their own terms. Patterns receives the purchase result needed to unlock Pro and stores that entitlement locally. Anonymous analytics may record only that a purchase was started or completed. It never includes price, receipt data, transaction identifiers, StoreKit identifiers, RevenueCat identity, financial information, journal entries, or OCD records.'
+      body: 'Apple App Store and Google Play process in-app purchases under their own terms. Patterns receives the purchase result needed to unlock Pro and stores that entitlement locally. Anonymous analytics may record only that a purchase was started or completed. It never includes price, receipt data, transaction identifiers, StoreKit identifiers, financial information, journal entries, or OCD records.'
     },
     {
       title: 'Export and import',
@@ -56,7 +60,11 @@
     },
     {
       title: 'This website',
-      body: 'patternsocd.com does not use analytics, advertising, or tracking cookies, and it does not load fonts or scripts from other companies. The site is hosted on GitHub Pages, which, like any web host, processes your IP address and basic request details to deliver pages and keep the service secure. Patterns does not receive or use those logs.'
+      body: 'patternsocd.com does not use analytics, advertising, or tracking cookies, and it does not load fonts or scripts from other companies. The site is hosted on Vercel, which, like any web host, processes your IP address and basic request details to deliver pages and keep the service secure. Vercel keeps these request logs for a limited period. Patterns does not use them to analyse or identify visitors.'
+    },
+    {
+      title: 'Website storage',
+      body: 'The website uses your browser\'s storage, not cookies, and nothing in it is sent to Patterns. It remembers your light or dark theme choice. For the current tab only, it keeps a campaign or creator referral code from the link you arrived through and where your last store button was heading, and these are cleared when you close the tab. The free SUDS rater and exposure hierarchy tools run entirely in your browser: what you type in them is never sent to Patterns or anyone else, is not saved unless you tick "Keep on this device", and is erased from the browser when you untick it or clear the list. You can also remove all of it by clearing this site\'s data in your browser settings.'
     }
   ];
 </script>
@@ -94,7 +102,7 @@
       <div class="policy">
         <header class="policy-head">
           <h2 class="serif">Privacy policy</h2>
-          <p class="updated">Last updated: August 25, 2026</p>
+          <p class="updated">Last updated: December 5, 2026</p>
         </header>
         <ol class="blocks">
           {#each policyBlocks as block, index (block.title)}
