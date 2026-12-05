@@ -14,3 +14,7 @@ vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 .vercel
 .env*
+
+# Playwright output
+/test-results
+/playwright-report

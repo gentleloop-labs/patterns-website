@@ -1,6 +1,8 @@
 # Patterns Website
 
-Marketing site for [Patterns](https://patternsocd.com/), built with SvelteKit.
+Marketing site and blog for [Patterns](https://patternsocd.com/), built with SvelteKit.
+The apps live in [gentleloop-labs/patterns](https://github.com/gentleloop-labs/patterns);
+this repo was split from its `website/` folder on 2026-12-05, history included.
 
 **Preferred host is the apex domain:** `https://patternsocd.com/` (no `www`).
 Canonicals, Open Graph URLs, the sitemap, and `robots.txt` all use apex. DNS
@@ -9,7 +11,6 @@ should 308 `www.patternsocd.com` → `patternsocd.com`, not the other way around
 ## Development
 
 ```bash
-cd website
 npm install
 npm run dev
 ```
@@ -48,8 +49,8 @@ own cards, generated with `npm run og:blog`.
 
 ## Deploy
 
-Production deploys via Vercel. Pushes that change `website/**` should rebuild
-the site. After domain changes, confirm:
+Production deploys via Vercel: every push to `master` rebuilds the site, and other
+branches get preview deployments. After domain changes, confirm:
 
 ```bash
 curl -sI https://patternsocd.com/          # 200
