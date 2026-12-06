@@ -2,6 +2,7 @@
   import ContentContainer from '$lib/components/ContentContainer.svelte';
   import AnimatedOnScroll from '$lib/components/AnimatedOnScroll.svelte';
   import { CloudOff, BarChart3, Code } from 'lucide-svelte';
+  import { links } from '$lib/data/links';
 
   const points = [
     {
@@ -65,6 +66,11 @@
     {
       title: 'Website storage',
       body: 'The website uses your browser\'s storage, not cookies, and nothing in it is sent to Patterns. It remembers your light or dark theme choice. For the current tab only, it keeps a campaign or creator referral code from the link you arrived through and where your last store button was heading, and these are cleared when you close the tab. The free SUDS rater and exposure hierarchy tools run entirely in your browser: what you type in them is never sent to Patterns or anyone else, is not saved unless you tick "Keep on this device", and is erased from the browser when you untick it or clear the list. You can also remove all of it by clearing this site\'s data in your browser settings.'
+    },
+    {
+      title: 'Contact',
+      body: 'For questions about this policy or about your data, email',
+      email: true
     }
   ];
 </script>
@@ -102,7 +108,7 @@
       <div class="policy">
         <header class="policy-head">
           <h2 class="serif">Privacy policy</h2>
-          <p class="updated">Last updated: December 5, 2026</p>
+          <p class="updated">Last updated: December 6, 2026</p>
         </header>
         <ol class="blocks">
           {#each policyBlocks as block, index (block.title)}
@@ -110,7 +116,16 @@
               <span class="num" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
               <div>
                 <h3>{block.title}</h3>
-                <p>{block.body}</p>
+                {#if block.email}
+                  <p>
+                    {block.body} <a href={links.mailto}>{links.email}</a>. Because Patterns has no
+                    accounts and your records stay on your device, we cannot look up, export, or
+                    delete them for you; you control them in the app. Please do not include health
+                    details in your email.
+                  </p>
+                {:else}
+                  <p>{block.body}</p>
+                {/if}
               </div>
             </li>
           {/each}
@@ -260,6 +275,14 @@
     font-size: 16px;
     line-height: 1.7;
     color: color-mix(in srgb, var(--text) 76%, var(--bg));
+  }
+
+  .blocks p a {
+    color: var(--text);
+    text-decoration: underline;
+    text-decoration-color: var(--accent);
+    text-underline-offset: 3px;
+    overflow-wrap: anywhere;
   }
 
   @media (max-width: 899px) {

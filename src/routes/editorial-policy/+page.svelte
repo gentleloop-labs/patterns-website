@@ -125,9 +125,10 @@
       <div class="callout">
         <h2>Questions or corrections</h2>
         <p>
-          Open an issue through the <a href={links.issues}>Patterns project</a> with the page URL,
-          the statement in question, and a reliable supporting source. Do not include private
-          health information in a public issue.
+          Email <a href={links.mailto}>{links.email}</a> or open an issue through the
+          <a href={links.issues}>Patterns project</a> with the page URL, the statement in question,
+          and a reliable supporting source. Do not include private health information in a public
+          issue.
         </p>
       </div>
     </div>

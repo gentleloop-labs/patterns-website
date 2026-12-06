@@ -87,6 +87,8 @@ test.describe('exposure hierarchy builder', () => {
 
   test("loads the article's example", async ({ page }) => {
     await page.goto('/blog/how-to-build-an-exposure-hierarchy');
+    // A click before hydration hits the static HTML and does nothing.
+    await page.waitForLoadState('networkidle');
     const tool = page.locator('section[aria-labelledby="hierarchy-tool-title"]');
     await tool.getByRole('button', { name: /contamination example/ }).click();
     await expect(tool.locator('ol.rungs > li')).toHaveCount(8);

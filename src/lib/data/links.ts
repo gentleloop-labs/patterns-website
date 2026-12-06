@@ -10,6 +10,8 @@ export const links = {
   license: 'https://github.com/gentleloop-labs/patterns/blob/master/LICENSE',
   maskedsyntax: 'https://maskedsyntax.com/',
   site: 'https://patternsocd.com/',
+  email: 'hello@gentlelooplabs.com',
+  mailto: 'mailto:hello@gentlelooplabs.com',
   library: 'https://patternsocd.com/learn',
   author: 'https://patternsocd.com/about/aftaab-siddiqui',
   editorialPolicy: 'https://patternsocd.com/editorial-policy',

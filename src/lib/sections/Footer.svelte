@@ -21,6 +21,7 @@
     { label: 'Ko-fi', url: links.kofi },
     { label: 'Sponsor', url: links.sponsors },
     { label: 'Issues', url: links.issues },
+    { label: 'Contact', url: links.mailto },
     { label: 'License', url: links.license }
   ];
 
@@ -54,8 +55,8 @@
           {#each projectLinks as link}
             <a
               href={link.url}
-              target="_blank"
-              rel="noopener noreferrer"
+              target={link.url.startsWith('mailto:') ? undefined : '_blank'}
+              rel={link.url.startsWith('mailto:') ? undefined : 'noopener noreferrer'}
               onclick={() => trackClick(link.label)}
             >{link.label}</a>
           {/each}
