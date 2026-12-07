@@ -61,7 +61,7 @@
     },
     {
       title: 'This website',
-      body: 'patternsocd.com does not use analytics, advertising, or tracking cookies, and it does not load fonts or scripts from other companies. The site is hosted on Vercel, which, like any web host, processes your IP address and basic request details to deliver pages and keep the service secure. Vercel keeps these request logs for a limited period. Patterns does not use them to analyse or identify visitors.'
+      body: 'patternsocd.com does not use analytics, advertising, or tracking cookies, and it does not load fonts or scripts from other companies. Requests to the site pass through Cloudflare, which provides its DNS and network protection, and the pages are hosted on Vercel. Like any web host, both process your IP address and basic request details, such as the page requested and your browser type, to deliver pages and keep the service secure, and each keeps request logs for a limited period. Neither sets cookies on this site, and Patterns does not use these logs to analyse or identify visitors.'
     },
     {
       title: 'Website storage',
@@ -108,7 +108,7 @@
       <div class="policy">
         <header class="policy-head">
           <h2 class="serif">Privacy policy</h2>
-          <p class="updated">Last updated: December 6, 2026</p>
+          <p class="updated">Last updated: December 7, 2026</p>
         </header>
         <ol class="blocks">
           {#each policyBlocks as block, index (block.title)}
