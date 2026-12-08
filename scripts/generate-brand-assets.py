@@ -23,7 +23,7 @@ import hashlib
 from pathlib import Path
 
 import numpy as np
-from PIL import Image
+from PIL import Image, ImageDraw
 
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / 'brand-source'
@@ -44,9 +44,11 @@ POSE_MODULE = ROOT / 'src/lib/data/mascotPoses.ts'
 # The logo's flat background, sampled from its corners.
 GOLD = (211, 159, 24)
 
-# Square crop of the logo that keeps the full scribble with a slim gold margin.
-# Used where every pixel counts (favicons).
-FAVICON_CROP = (80, 82, 1174, 1176)
+# Favicons and the regular install icons get rounded corners, matching the
+# on-page logo (8px on 36px). Browsers draw favicons exactly as shaped, so the
+# corners are transparent in the file. The Apple touch icon and maskable icons
+# stay square: iOS and Android mask those themselves.
+ROUNDED_RADIUS = 0.22  # of the icon's width
 
 # Maskable icons: launchers may cut to a circle of 80% of the width. The
 # scribble reaches 47% of the width from the centre, so it is drawn at 82%.
@@ -79,6 +81,16 @@ def resize(image, size):
     return image.resize(size, Image.LANCZOS, reducing_gap=3.0)
 
 
+def rounded(image, size):
+    """Resize to a square icon with antialiased, transparent rounded corners."""
+    big = size * 8
+    mask = Image.new('L', (big, big), 0)
+    ImageDraw.Draw(mask).rounded_rectangle((0, 0, big - 1, big - 1), radius=round(big * ROUNDED_RADIUS), fill=255)
+    icon = resize(image, (size, size)).convert('RGBA')
+    icon.putalpha(resize(mask, (size, size)))
+    return icon
+
+
 def save_png(image, path):
     path.parent.mkdir(parents=True, exist_ok=True)
     image.save(path, optimize=True)
@@ -87,20 +99,21 @@ def save_png(image, path):
 
 def logo_assets():
     logo = Image.open(LOGO).convert('RGB')
-    tight = logo.crop(FAVICON_CROP)
 
     # 512 for structured data and the share card; 160 for on-page marks (<= 56px).
     save_png(resize(logo, (512, 512)), STATIC / 'assets/logo.png')
     save_png(resize(logo, (160, 160)), STATIC / 'assets/logo-160.png')
     save_png(resize(logo, (180, 180)), STATIC / 'apple-touch-icon.png')
-    save_png(resize(tight, (64, 64)), STATIC / 'favicon.png')
+    save_png(rounded(logo, 64), STATIC / 'favicon.png')
 
+    # Each .ico size is rounded at its own resolution, not scaled down from 48.
     ico = STATIC / 'favicon.ico'
-    resize(tight, (48, 48)).save(ico, sizes=[(16, 16), (32, 32), (48, 48)])
+    frames = [rounded(logo, s) for s in (48, 32, 16)]
+    frames[0].save(ico, sizes=[(48, 48), (32, 32), (16, 16)], append_images=frames[1:])
     print(f'{ico.relative_to(ROOT)}  16/32/48')
 
     for size in (192, 512):
-        save_png(resize(logo, (size, size)), STATIC / f'icons/Icon-{size}.png')
+        save_png(rounded(logo, size), STATIC / f'icons/Icon-{size}.png')
         inner = round(size * MASKABLE_SCALE)
         maskable = Image.new('RGB', (size, size), GOLD)
         offset = (size - inner) // 2

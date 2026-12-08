@@ -7,9 +7,9 @@ import { links } from './links';
  * Also bump it by hand in src/app.html and static/manifest.json.
  */
 export const brand = {
-  version: 'doodle-1',
+  version: 'doodle-2',
   /** 160px logo for on-page marks up to 56px. */
-  mark: '/assets/logo-160.png?v=doodle-1'
+  mark: '/assets/logo-160.png?v=doodle-2'
 } as const;
 
 /**
