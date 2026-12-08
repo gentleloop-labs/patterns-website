@@ -191,6 +191,8 @@
   }
 
   .item p {
+    /* Rows span the container; the answer keeps a readable line length. */
+    max-width: 720px;
     margin: 0;
     padding: 0 32px 22px 0;
     font-size: 16px;
@@ -200,7 +202,6 @@
 
   /* Homepage variant */
   .list {
-    max-width: 760px;
     margin: 0 auto;
     border-top: 1px solid var(--border);
     border-bottom: 1px solid var(--border);
@@ -251,7 +252,6 @@
   }
 
   .rows {
-    max-width: 1080px;
     margin: 64px auto 0;
     border-bottom: 1px solid var(--border);
   }
@@ -331,7 +331,6 @@
   }
 
   .disclaimer-wrap {
-    max-width: 1080px;
     margin: 48px auto 0;
   }
 

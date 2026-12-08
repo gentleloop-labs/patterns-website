@@ -106,7 +106,6 @@
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 20px;
-    max-width: 860px;
     margin: 48px auto 0;
   }
 

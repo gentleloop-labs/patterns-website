@@ -90,7 +90,6 @@
   }
 
   .pager {
-    max-width: 760px;
     margin: 36px auto 0;
     display: flex;
     align-items: center;

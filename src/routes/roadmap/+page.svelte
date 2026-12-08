@@ -682,7 +682,6 @@
   }
 
   .cta-banner {
-    max-width: 960px;
     margin: 0 auto 56px;
     padding: 36px;
     border-radius: 20px;

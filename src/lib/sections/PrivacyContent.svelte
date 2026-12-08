@@ -169,7 +169,6 @@
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 20px;
-    max-width: 1080px;
     margin: 52px auto 0;
   }
 
@@ -211,7 +210,6 @@
   /* Policy: a single reading column, centred like the header above it. */
   /* Same width as the summary cards above, so the page has one edge. */
   .policy {
-    max-width: 1080px;
     margin: 72px auto 0;
     padding-top: 48px;
     border-top: 1px solid var(--border);

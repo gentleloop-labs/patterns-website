@@ -96,7 +96,7 @@
 
 <style>
   .blog {
-    --blog-content-width: 980px;
+    --blog-content-width: none;
     background: var(--surface);
   }
 

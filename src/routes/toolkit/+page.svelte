@@ -262,7 +262,6 @@
   }
 
   .block {
-    max-width: 1000px;
     margin: 0 auto 72px;
   }
 
@@ -450,7 +449,6 @@
     grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
     align-items: center;
     gap: 48px;
-    max-width: 1000px;
     margin: 0 auto 72px;
     padding: 48px;
     border: 1px solid var(--border);
@@ -572,7 +570,6 @@
   }
 
   .disclaimer-wrap {
-    max-width: 1000px;
     margin: 0 auto 24px;
   }
 
@@ -580,7 +577,6 @@
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 12px;
-    max-width: 1000px;
     margin: 0 auto;
   }
 

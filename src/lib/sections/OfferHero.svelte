@@ -75,7 +75,6 @@
     grid-template-columns: minmax(0, 1fr) 320px;
     align-items: end;
     gap: 64px;
-    max-width: 960px;
     margin: 0 auto;
   }
 
