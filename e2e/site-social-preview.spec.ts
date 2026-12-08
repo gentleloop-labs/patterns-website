@@ -1,6 +1,6 @@
 import { expect, test } from '@playwright/test';
 
-const imageUrl = 'https://patternsocd.com/og/patterns-share-v2.png';
+const imageUrl = 'https://patternsocd.com/og/patterns-share-v3.png';
 
 test('uses the refreshed share card on general website pages', async ({ page, request }) => {
   for (const path of ['/', '/blog', '/learn']) {
@@ -15,7 +15,7 @@ test('uses the refreshed share card on general website pages', async ({ page, re
     );
   }
 
-  const image = await request.get('/og/patterns-share-v2.png');
+  const image = await request.get('/og/patterns-share-v3.png');
   expect(image.ok()).toBe(true);
   expect(image.headers()['content-type']).toContain('image/png');
   expect((await image.body()).byteLength).toBeGreaterThan(100_000);

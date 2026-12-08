@@ -42,6 +42,12 @@ npm run preview
 
 Static output is written to `build/`.
 
+Brand images (logo, favicons, app icons, mascot poses) are generated from the
+approved Doodle artwork in `brand-source/` with `npm run brand:assets` (Python 3
+with Pillow). Don't edit the source files; when the artwork changes, add new
+sources and bump `brand.version` in `src/lib/data/site.ts`, `src/app.html` and
+`static/manifest.json`.
+
 The shared social preview image is generated from existing product artwork with
 `npm run og:site`. Keep its URL versioned when replacing it so social platforms
 can fetch the new card instead of a cached older image. Blog articles use their

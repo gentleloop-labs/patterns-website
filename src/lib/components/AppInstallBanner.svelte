@@ -3,6 +3,7 @@
   import { X } from 'lucide-svelte';
   import StoreLink from '$lib/components/StoreLink.svelte';
   import { logEvent } from '$lib/utils/analytics';
+  import { brand } from '$lib/data/site';
   import {
     dismissInstallBanner,
     isAndroid,
@@ -38,7 +39,7 @@
 
 {#if visible}
   <aside class="install-banner" aria-label="Get the Patterns app">
-    <img src="/assets/logo.png" alt="" width="44" height="44" class="icon" />
+    <img src={brand.mark} alt="" width="44" height="44" class="icon" />
     <div class="copy">
       <strong>Patterns</strong>
       <span>OCD tracker & journal · {storeLabel}</span>

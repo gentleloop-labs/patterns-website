@@ -18,8 +18,8 @@ describe('site metadata', () => {
   });
 
   it('uses a versioned 1200 by 630 site-wide social image', () => {
-    expect(site.ogImage).toBe(`${links.site}og/patterns-share-v2.png`);
-    const image = readFileSync(join(process.cwd(), 'static/og/patterns-share-v2.png'));
+    expect(site.ogImage).toBe(`${links.site}og/patterns-share-v3.png`);
+    const image = readFileSync(join(process.cwd(), 'static/og/patterns-share-v3.png'));
     expect(image.toString('ascii', 1, 4)).toBe('PNG');
     expect(image.readUInt32BE(16)).toBe(site.ogImageWidth);
     expect(image.readUInt32BE(20)).toBe(site.ogImageHeight);

@@ -3,6 +3,7 @@
   import { goto } from '$app/navigation';
   import { theme } from '$lib/stores/theme';
   import { proPricing } from '$lib/data/pricing';
+  import { brand } from '$lib/data/site';
   import { logEvent } from '$lib/utils/analytics';
   import ContentContainer from './ContentContainer.svelte';
   import { Download, Menu, X, Sun, Moon, ChevronDown } from 'lucide-svelte';
@@ -98,7 +99,7 @@
   <ContentContainer>
     <nav class="nav-inner" aria-label="Main">
       <button type="button" class="brand" onclick={goHome}>
-        <img src="/assets/logo.png" alt="" width="36" height="36" />
+        <img src={brand.mark} alt="" width="36" height="36" />
         <span>Patterns</span>
       </button>
 

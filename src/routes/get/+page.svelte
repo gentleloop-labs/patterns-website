@@ -4,7 +4,7 @@
   import BrandIcon from '$lib/components/BrandIcon.svelte';
   import StoreLink from '$lib/components/StoreLink.svelte';
   import DeviceFrame from '$lib/components/DeviceFrame.svelte';
-  import { site } from '$lib/data/site';
+  import { brand, site } from '$lib/data/site';
   import { links } from '$lib/data/links';
   import { deviceCategory, ensureAnalyticsLoaded, logEvent } from '$lib/utils/analytics';
   import { getAttribution } from '$lib/utils/attribution';
@@ -78,7 +78,7 @@
   <div class="grid">
     <section class="pitch">
       <a class="brand" href="/" aria-label="Patterns home">
-        <img src="/assets/logo.png" alt="" width="56" height="56" />
+        <img src={brand.mark} alt="" width="56" height="56" />
       </a>
 
       <h1 class="headline serif">Patterns: OCD &amp; ERP Journal</h1>

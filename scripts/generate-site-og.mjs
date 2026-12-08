@@ -3,7 +3,7 @@ import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 
 const root = process.cwd();
-const output = join(root, 'static/og/patterns-share-v2.png');
+const output = join(root, 'static/og/patterns-share-v3.png');
 const logo = await readFile(join(root, 'static/assets/logo.png'));
 const product = await readFile(join(root, 'static/assets/website-cta-1200.jpg'));
 const logoUrl = `data:image/png;base64,${logo.toString('base64')}`;

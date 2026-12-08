@@ -61,7 +61,7 @@ const staticEntries: Entry[] = [
         title: 'A person pausing with a phone during an everyday journey'
       },
       {
-        loc: `${links.site}og/patterns-share-v2.png`,
+        loc: `${links.site}og/patterns-share-v3.png`,
         title: 'Patterns private OCD journal and ERP app share preview'
       }
     ]

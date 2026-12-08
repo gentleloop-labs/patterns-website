@@ -1,6 +1,7 @@
 <script lang="ts">
   import ContentContainer from '$lib/components/ContentContainer.svelte';
   import { links } from '$lib/data/links';
+  import { brand } from '$lib/data/site';
   import { logEvent } from '$lib/utils/analytics';
 
   const resourceLinks = [
@@ -38,7 +39,7 @@
     <div class="footer-grid">
       <div class="brand">
         <div class="brand-row">
-          <img src="/assets/logo.png" alt="" width="28" height="28" />
+          <img src={brand.mark} alt="" width="28" height="28" />
           <span>Patterns</span>
         </div>
         <p>Clarity for the mind through<br />structured reflection.</p>
