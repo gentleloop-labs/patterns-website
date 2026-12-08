@@ -28,7 +28,7 @@
         <h2 id="offer-title" class="headline serif">Patterns Pro is half price until the end of the year.</h2>
 
         <p class="price">
-          <Mascot size={72} loading="eager" class="offer-mascot" />
+          <Mascot pose="waving" size={72} loading="eager" class="offer-mascot" />
           <span class="now serif">{proPricing.currentUsd}</span>
           <span class="was"><span class="sr-only">Previously</span><s>{proPricing.previousUsd}</s></span>
           <span class="once">one payment, yours to keep</span>

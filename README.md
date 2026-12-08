@@ -42,8 +42,9 @@ npm run preview
 
 Static output is written to `build/`.
 
-Brand images (logo, favicons, app icons, mascot poses) are generated from the
-approved Doodle artwork in `brand-source/` with `npm run brand:assets` (Python 3
+Brand images (logo, favicons, app icons, and a light and a dark file for each
+of the nine mascot poses, plus `src/lib/data/mascotPoses.ts`) are generated from
+the approved Doodle artwork in `brand-source/` with `npm run brand:assets` (Python 3
 with Pillow). Don't edit the source files; when the artwork changes, add new
 sources and bump `brand.version` in `src/lib/data/site.ts`, `src/app.html` and
 `static/manifest.json`.

@@ -9,9 +9,7 @@ import { links } from './links';
 export const brand = {
   version: 'doodle-1',
   /** 160px logo for on-page marks up to 56px. */
-  mark: '/assets/logo-160.png?v=doodle-1',
-  /** Doodle waving, 209x240, transparent. */
-  mascotWave: { src: '/assets/mascot/doodle-wave.webp', width: 209, height: 240 }
+  mark: '/assets/logo-160.png?v=doodle-1'
 } as const;
 
 /**
