@@ -67,7 +67,8 @@
   function goHome() {
     mobileMenuOpen = false;
     if ($page.url.pathname === '/') {
-      scrollToSection('hero');
+      // The top of the page, not #hero: the offer hero sits above it.
+      window.scrollTo({ top: 0, behavior: 'smooth' });
     } else {
       goto('/');
     }
