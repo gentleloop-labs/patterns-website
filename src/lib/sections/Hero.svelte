@@ -36,7 +36,7 @@
 
       <ul class="facts" aria-label="At a glance">
         <li>Free to download</li>
-        <li>Stays on your phone</li>
+        <li>Stored on your phone</li>
         <li>Optional one-time Pro</li>
       </ul>
     </div>

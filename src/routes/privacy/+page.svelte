@@ -18,7 +18,7 @@
 
 <Seo
   title="Privacy Policy - Patterns"
-  description="Patterns privacy policy: personal OCD data stays on-device, with no accounts or cloud sync and optional privacy-preserving product analytics."
+  description="Patterns privacy policy: personal OCD data is stored on your device, with no accounts, nothing on our servers, and optional privacy-preserving product analytics."
   path="privacy"
   {jsonLd}
 />

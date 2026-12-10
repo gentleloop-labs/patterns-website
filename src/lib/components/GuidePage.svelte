@@ -55,8 +55,8 @@
       <section class="cta" aria-labelledby="guide-cta-heading">
         <h2 id="guide-cta-heading">Practise between sessions, privately</h2>
         <p>
-          Patterns is a free OCD journal and ERP companion. No account, no cloud sync,
-          and your records stay on your device.
+          Patterns is a free OCD journal and ERP companion. No account, nothing synced to
+          our servers, and your records are stored on your device.
         </p>
         <div class="cta-buttons">
           <StoreLink store="app_store" placement="body" class="store-btn">

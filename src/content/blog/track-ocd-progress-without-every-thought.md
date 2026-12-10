@@ -58,7 +58,7 @@ Three questions can be enough:
 2. **What did I do differently, even once?** A small change may be worth noting without turning it into a pass/fail grade.
 3. **What do I want to bring to a conversation?** Write down one example or question for a therapist, or for a future assessment.
 
-The entries stay on your device, and Patterns does not require an account. You can [explore or download Patterns](/get) if a private place for this kind of review would help. Its trends reflect only what you entered; they cannot account for missed days, changes in context, or everything that matters in recovery.
+The entries are stored on your device, and Patterns does not require an account. You can [explore or download Patterns](/get) if a private place for this kind of review would help. Its trends reflect only what you entered; they cannot account for missed days, changes in context, or everything that matters in recovery.
 
 ## What a number can and cannot show
 

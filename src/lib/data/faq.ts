@@ -56,7 +56,7 @@ export const faqs: FaqItem[] = [
     group: 'privacy',
     homepage: true,
     answer:
-      'Yes. Your journal entries, intrusive thoughts, compulsions, exposures, notes, ratings, and other personal OCD data stay on your device. Patterns has no accounts, cloud sync, ads, or third-party analytics SDK. Optional anonymous product analytics are off by default and send only a random installation ID, platform, app version, and whitelisted feature-use event names and times. Personal OCD content is never included, and uploaded events expire within 90 days. The app is open source, so anyone can verify this.'
+      'Yes. Your journal entries, intrusive thoughts, compulsions, exposures, notes, ratings, and other personal OCD data are stored on your device, never on our servers. Patterns has no accounts, ads, or third-party analytics SDK. If you use your phone\'s own backup (iCloud or Google), it may include Patterns like your other apps. Optional anonymous product analytics are off by default and send only a random installation ID, platform, app version, and whitelisted feature-use event names and times. Personal OCD content is never included, and uploaded events expire within 90 days. The app is open source, so anyone can verify this.'
   },
   {
     question: 'Which platforms is Patterns available on?',
@@ -75,7 +75,7 @@ export const faqs: FaqItem[] = [
     question: 'Can I back up or move my data?',
     group: 'privacy',
     answer:
-      'Yes. You can manually export all of your entries to a JSON backup file and import it again later or on another device. Importing replaces the current local journal and OCD entries in the app.'
+      "Yes. If your phone's own backup (iCloud Backup or Google backup) is on, it includes Patterns like your other apps, so your entries can move to a new phone with it. You can also export all of your entries to a backup file yourself and import it again later or on another device. Importing replaces the current local journal and OCD entries in the app."
   },
   {
     question: 'Can I lock the app?',

@@ -20,7 +20,7 @@ export const trustItems: TrustItem[] = [
   },
   {
     title: 'Private and inspectable',
-    description: 'Your OCD content stays on your device, and the app is open source.',
+    description: 'Your OCD content is stored on your device, never on our servers, and the app is open source.',
     href: '/privacy',
     linkLabel: 'See how privacy works'
   }

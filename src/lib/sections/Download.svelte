@@ -20,8 +20,8 @@
         <p class="eyebrow">Download</p>
         <h2 id="download-title" class="title serif">Take Patterns with you</h2>
         <p class="subtitle">
-          Free on iPhone and Android. No account, no cloud sync, and nothing you write leaves
-          your phone unless you export it.
+          Free on iPhone and Android. No account, and nothing you write is sent to our
+          servers.
         </p>
       </div>
 
@@ -60,8 +60,9 @@
       </div>
 
       <p class="footnote">
-        Your records stay on the phone you write them on. There is no account to sync them, so
-        use the backup file in Settings if you move to a new phone.
+        Your records are stored on the phone you write them on, with no account to sync them. If you
+        move to a new phone, your phone's own backup (iCloud or Google) can bring them along, or use
+        the backup file in Settings.
       </p>
     </AnimatedOnScroll>
   </ContentContainer>

@@ -50,7 +50,7 @@ related: [between-therapy-sessions, what-i-wanted-in-an-ocd-app, why-patterns-st
   I also knew it had to be private in a way I could feel. Not "we take privacy
   seriously" in a footer - <a href="/blog/why-patterns-stays-private">actually
   private</a>. So everything you write in Patterns
-  stays on your device. No account, no cloud, no one on the other end. I made that
+  is stored on your device. No account, nothing on our servers, no one on the other end. I made that
   choice for myself first, because I could not be honest in a journal I did not
   trust.
 </p>

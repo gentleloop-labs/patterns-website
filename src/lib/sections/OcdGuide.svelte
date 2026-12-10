@@ -100,7 +100,7 @@
     <p>
       Patterns gives you a calm, private space to log obsessions and compulsions as they
       happen, rate your distress on a 0–10 scale, and review the trend over days and
-      weeks. Your journal and OCD records stay on your device - no accounts, no cloud sync - so it's a safe
+      weeks. Your journal and OCD records are stored on your device - no accounts, nothing on our servers - so it's a safe
       place to be honest. <a href="/#download">Download Patterns</a> or read about
       <a href="/erp">how it supports ERP</a>.
     </p>

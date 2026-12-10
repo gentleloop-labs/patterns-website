@@ -197,7 +197,7 @@
     {
       icon: FolderLock,
       title: 'Private by design',
-      body: 'Your journal and OCD records stay on your device. No account or cloud sync. Lock the app behind Face ID or your passcode, and keep your own backup as a single file. Optional anonymous feature-use analytics stay off unless you turn them on, and never include personal OCD content.'
+      body: 'Your journal and OCD records are stored on your device. No account, and nothing syncs to our servers. Lock the app behind Face ID or your passcode, and keep your own backup as a single file. Optional anonymous feature-use analytics stay off unless you turn them on, and never include personal OCD content.'
     },
     {
       icon: Crown,
@@ -379,7 +379,7 @@
         <h2 id="cta-title">Try what is already here</h2>
         <p>
           Everything in the first column is in the app today, and most of it is free. No
-          account, no cloud, no ads. You can be writing or delaying an urge a minute after you open it.
+          account, nothing on our servers, no ads. You can be writing or delaying an urge a minute after you open it.
         </p>
         <div class="actions">
           <a href="/#download" class="link-pill">Download Patterns <ArrowRight size={16} /></a>

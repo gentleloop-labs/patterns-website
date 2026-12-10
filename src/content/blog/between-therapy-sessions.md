@@ -112,7 +112,7 @@ Patterns is designed as a self-management and between-session support tool. It i
 
 Proper OCD treatment is not equally available to everyone. Therapy is expensive over the months or years that regular sessions can take, clinicians specifically trained in ERP can be hard to find depending on where you live, and waiting lists put support at a distance from the moments when you are actually struggling. None of that is fixed by software, and I am not going to claim it is. What I could control was friction, privacy and cost.
 
-Entries stay on the device. No account, no sign-up wall, nothing sent to a server for the app to be useful. I made that decision for myself first, because I knew I would not write honestly otherwise.
+Entries are stored on the device. No account, no sign-up wall, nothing sent to a server for the app to be useful. I made that decision for myself first, because I knew I would not write honestly otherwise.
 
 On price: the core features are free. Pro is a one-time purchase with lifetime access, $19.99, down from $39.99, one payment, kept for good. There is no subscription and there is not going to be one. If you already own Pro, nothing changes and you are never charged again.
 

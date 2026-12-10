@@ -75,7 +75,7 @@
         'Longitudinal self-check history and trends',
         'Optional PDF export for discussion with a clinician',
         'Mobile app for iOS and Android',
-        'Local-first storage - no accounts or cloud sync',
+        'Local-first storage - no accounts, nothing synced to our servers',
         'Optional app lock with Face ID or device passcode',
         'Manual JSON export and import for backups'
       ],

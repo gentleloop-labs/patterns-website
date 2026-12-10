@@ -8,7 +8,7 @@
     {
       icon: CloudOff,
       title: 'OCD Data Stays Local',
-      description: 'Your journal, exposures, compulsions, notes, and ratings stay on your device.'
+      description: 'Your journal, exposures, compulsions, notes, and ratings are stored on your device, never on our servers.'
     },
     {
       icon: BarChart3,
@@ -82,8 +82,8 @@
         <p class="eyebrow">Privacy</p>
         <h1 id="privacy-title" class="title serif">Your data stays yours.</h1>
         <p class="intro">
-          Patterns is local-first. No accounts or cloud sync. Your journal and OCD records live on
-          your device. Optional, default-off anonymous product analytics contain only feature-use
+          Patterns is local-first. No accounts, and nothing syncs to our servers. Your journal and OCD
+          records live on your device, and your phone's own backup may include them. Optional, default-off anonymous product analytics contain only feature-use
           events and never include personal OCD content.
         </p>
       </div>
@@ -108,7 +108,7 @@
       <div class="policy">
         <header class="policy-head">
           <h2 class="serif">Privacy policy</h2>
-          <p class="updated">Last updated: December 7, 2026</p>
+          <p class="updated">Last updated: December 10, 2026</p>
         </header>
         <ol class="blocks">
           {#each policyBlocks as block, index (block.title)}
@@ -119,7 +119,7 @@
                 {#if block.email}
                   <p>
                     {block.body} <a href={links.mailto}>{links.email}</a>. Because Patterns has no
-                    accounts and your records stay on your device, we cannot look up, export, or
+                    accounts and your records are never on our servers, we cannot look up, export, or
                     delete them for you; you control them in the app. Please do not include health
                     details in your email.
                   </p>

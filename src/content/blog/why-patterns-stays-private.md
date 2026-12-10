@@ -2,7 +2,7 @@
 title: Why Patterns keeps your OCD data private
 description: People with OCD write down their most frightening thoughts. Patterns keeps that content on-device and makes limited anonymous product analytics optional.
 date: '2026-07-11'
-updated: '2026-08-25'
+updated: '2026-12-10'
 readingMinutes: 3
 excerpt: The things people with OCD write down are exactly the things they least want anyone to see. So Patterns keeps all of it on your device. Here is why.
 category: personal-stories
@@ -23,8 +23,10 @@ related: [why-i-built-patterns, what-i-wanted-in-an-ocd-app]
 <p>
   Everything you record in Patterns - journal entries, tracked obsessions and
   compulsions, distress ratings, every note in the recovery toolkit - is stored
-  locally on your device. There is no account to create. There is no cloud sync.
-  I cannot read your entries because they never leave your phone or computer.
+  locally on your device. There is no account to create, and nothing syncs to our
+  servers. I cannot read your entries because they never reach me. If you use your
+  phone's own backup, iCloud or Google, it includes Patterns like your other apps,
+  stored under your account by Apple or Google, not by me.
 </p>
 <p>
   Patterns offers optional, default-off first-party product analytics to understand
@@ -35,7 +37,7 @@ related: [why-i-built-patterns, what-i-wanted-in-an-ocd-app]
   collection off at any time in Privacy settings.
 </p>
 <p>
-  When you want a backup, you export a file yourself, and it goes wherever you
+  When you want a backup of your own, you export a file yourself, and it goes wherever you
   decide to put it. The control stays with you. That is not a premium feature or a
   toggle buried in settings - it is just how the app is built.
 </p>
@@ -69,7 +71,7 @@ related: [why-i-built-patterns, what-i-wanted-in-an-ocd-app]
 
 <h2>The short version</h2>
 <p>
-  No account. No cloud sync. Your thoughts stay on your device. Anonymous feature-use
+  No account. Nothing on our servers. Your thoughts stay with you. Anonymous feature-use
   analytics are optional and never contain personal OCD content. If you have OCD, you
   deserve at least one place that is genuinely safe to be honest - and I wanted that
   place to exist, so I built it.

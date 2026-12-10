@@ -41,7 +41,7 @@ related: [between-therapy-sessions, is-patterns-a-cbt-app, why-patterns-stays-pr
 <p>
   I am not writing my worst intrusive thoughts into something that wants an account
   first. Every app that opened with a sign-up wall lost me immediately. The OCD app I
-  wanted would keep everything on my device, no login, no cloud, nobody on the other
+  wanted would keep everything on my device, no login, nothing on someone else's server, nobody on the other
   end. That turned out to be non-negotiable - I could not be honest otherwise.
 </p>
 
@@ -57,7 +57,7 @@ related: [between-therapy-sessions, is-patterns-a-cbt-app, why-patterns-stays-pr
 <p>
   Eventually I stopped searching and built the thing from the list. That is what
   <a href="/">Patterns</a> is: a private OCD app built around
-  <a href="/erp">ERP</a>, with no account and no cloud. I am not a therapist and it is
+  <a href="/erp">ERP</a>, with no account and nothing on our servers. I am not a therapist and it is
   not a replacement for one - but it is the OCD app I kept looking for and never found.
 </p>
 <p>

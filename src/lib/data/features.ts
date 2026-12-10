@@ -37,7 +37,7 @@ export const features: Feature[] = [
     icon: Shield,
     title: 'Privacy First',
     description:
-      'Your journal entries and OCD records stay on your device. No cloud sync, ads, or third-party analytics SDK. Optional anonymous feature-use analytics never include personal OCD content.'
+      'Your journal entries and OCD records are stored on your device. Nothing syncs to our servers, and there are no ads or third-party analytics SDK. Optional anonymous feature-use analytics never include personal OCD content.'
   },
   {
     icon: Moon,

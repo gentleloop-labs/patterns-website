@@ -87,7 +87,7 @@
   <div class="callout">
     <h3>Your ERP practice, kept private</h3>
     <p>
-      Your ERP records stay on your device - no accounts, no cloud sync, and no one reading them.
+      Your ERP records are stored on your device - no accounts, nothing on our servers, and no one reading them.
       That privacy makes it easier to be honest, which is exactly what ERP needs.
       <a href="/#download">Download Patterns</a> or start with
       <a href="/ocd">understanding the OCD cycle</a>.

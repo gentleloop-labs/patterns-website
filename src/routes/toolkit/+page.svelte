@@ -208,7 +208,7 @@
           </p>
           <ul class="points">
             <li><Check size={16} strokeWidth={2} aria-hidden="true" /> Every Pro tool on this page</li>
-            <li><Check size={16} strokeWidth={2} aria-hidden="true" /> No subscription, no login, no cloud</li>
+            <li><Check size={16} strokeWidth={2} aria-hidden="true" /> No subscription, no login, nothing on our servers</li>
             <li><Check size={16} strokeWidth={2} aria-hidden="true" /> Restore it from Settings if you change phones</li>
           </ul>
           <div class="actions">

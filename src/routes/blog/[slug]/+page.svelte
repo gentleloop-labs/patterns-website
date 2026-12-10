@@ -160,8 +160,8 @@
       <section class="cta" aria-labelledby="cta-heading">
         <h2 id="cta-heading">Track the loop in a place that stays private</h2>
         <p>
-          Patterns is a free OCD journal and ERP companion. No account, no cloud sync,
-          and your journal and OCD records stay on your device.
+          Patterns is a free OCD journal and ERP companion. No account, nothing synced to
+          our servers, and your journal and OCD records are stored on your device.
         </p>
         <div class="cta-buttons">
           <StoreLink store="app_store" placement="body" class="store-btn">
