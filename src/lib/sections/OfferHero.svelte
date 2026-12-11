@@ -27,12 +27,22 @@
       <div class="copy">
         <h2 id="offer-title" class="headline serif">Patterns Pro is half price until the end of the year.</h2>
 
-        <p class="price">
+        <div class="price-block">
+          <p class="doodle-note">
+            <span class="note-text serif">Meet Doodle,<br />who keeps you company<br class="narrow-break" /> in Patterns</span>
+            <svg class="note-arrow" viewBox="0 0 64 40" aria-hidden="true" focusable="false">
+              <path d="M4 8 C 22 2, 44 6, 54 30" />
+              <path d="M45 25 L 54.5 31 L 58 20" />
+            </svg>
+          </p>
           <Mascot pose="waving" size={72} loading="eager" class="offer-mascot" />
+
+          <p class="price">
           <span class="now serif">{proPricing.currentUsd}</span>
           <span class="was"><span class="sr-only">Previously</span><s>{proPricing.previousUsd}</s></span>
           <span class="once">one payment, yours to keep</span>
-        </p>
+          </p>
+        </div>
 
         <p class="body">
           Exposure ladders, structured ERP programs, urge surfing, and uncertainty training. No
@@ -94,23 +104,67 @@
     letter-spacing: -0.02em;
   }
 
-  .price {
+  .price-block {
     position: relative;
-    display: flex;
-    align-items: baseline;
-    flex-wrap: wrap;
-    gap: 6px 14px;
-    margin: 28px 0 0;
+    /* Room between the headline and the rule for the note beside Doodle. */
+    margin: 64px 0 0;
     padding-top: 24px;
     border-top: 1px solid var(--border);
   }
 
+  .price {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 6px 14px;
+    margin: 0;
+  }
+
   /* Sits on the rule above the price, at its far end. */
-  .price :global(.offer-mascot) {
+  .price-block :global(.offer-mascot) {
     position: absolute;
     right: 8px;
     /* The pose image has ~3px of transparent padding under the shoes. */
     bottom: calc(100% - 4px);
+  }
+
+  /* A margin note to the left of Doodle, with a hand-drawn arrow curving
+     down into it. Doodle also appears on the app's home screen and empty
+     states, so the note names the mascot people will meet there. */
+  .doodle-note {
+    position: absolute;
+    right: 70px;
+    bottom: calc(100% + 20px);
+    display: flex;
+    align-items: flex-start;
+    gap: 2px;
+    margin: 0;
+    color: var(--text-secondary);
+    pointer-events: none;
+  }
+
+  .note-text {
+    font-size: 17px;
+    font-style: italic;
+    line-height: 1.2;
+    text-align: right;
+    white-space: nowrap;
+  }
+
+  .narrow-break {
+    display: none;
+  }
+
+  .note-arrow {
+    flex: none;
+    width: 46px;
+    height: 29px;
+    margin-top: 4px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.6;
+    stroke-linecap: round;
+    stroke-linejoin: round;
   }
 
   .now {
@@ -205,6 +259,18 @@
 
     .dot {
       display: none;
+    }
+
+    /* Phones: the note's second line would run off the left edge, so it
+       breaks once more and the headline moves up to make room. */
+    @media (max-width: 459px) {
+      .price-block {
+        margin-top: 88px;
+      }
+
+      .narrow-break {
+        display: inline;
+      }
     }
 
     .device {
