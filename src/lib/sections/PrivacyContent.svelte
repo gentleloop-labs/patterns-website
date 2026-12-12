@@ -48,6 +48,10 @@
       body: 'Apple App Store and Google Play process in-app purchases under their own terms. Patterns receives the purchase result needed to unlock Pro and stores that entitlement locally. Anonymous analytics may record only that a purchase was started or completed. It never includes price, receipt data, transaction identifiers, StoreKit identifiers, financial information, journal entries, or OCD records.'
     },
     {
+      title: 'Feedback you send',
+      body: 'Settings in the app includes an optional Send feedback form. Nothing is sent unless you write a message and tap Send. Patterns then sends your message, the email address you typed for a reply (if any), the app version, your phone\'s operating system version, and its model name to a first-party Cloudflare Worker, which passes them to Cloudflare\'s email service to deliver as one email to hello@gentlelooplabs.com. The Worker does not store or log your message and keeps no copy once the email is sent. To stop a single network from flooding the form, it hashes your IP address one way and passes the hash to Cloudflare\'s rate limiter, and neither the address nor the hash is stored. The message is not linked to your analytics UUID or to your records in the app. If analytics is on, it records only that the feedback form was opened. We keep the email in our mailbox only as long as we need it to reply and improve Patterns, and you can ask us to delete it by writing to hello@gentlelooplabs.com. Please leave out anything you would rather keep private.'
+    },
+    {
       title: 'Export and import',
       body: 'Manual export creates an unencrypted ZIP backup in the location you choose. It contains your records as JSON plus the exposure materials they use, such as audio recordings and images, and anyone who opens the file can read it. After export, that file may be handled by your device, cloud storage, email, or another document provider. Importing a backup replaces all current local records and exposure materials in the app.'
     },
@@ -57,7 +61,7 @@
     },
     {
       title: 'Data deletion',
-      body: 'You can delete individual OCD events in the app. Settings also includes a Wipe all data action that deletes local journal entries, OCD events, self-help practice records, exposure materials, app preferences, pending analytics events, and the local analytics UUID from the device. Already uploaded anonymous analytics events remain only until the automatic 90-day expiry described above. Copies you exported yourself, and earlier device backups, are not affected.'
+      body: 'You can delete individual OCD events in the app. Settings also includes a Wipe all data action that deletes local journal entries, OCD events, self-help practice records, exposure materials, app preferences, any unsent feedback draft, pending analytics events, and the local analytics UUID from the device. Already uploaded anonymous analytics events remain only until the automatic 90-day expiry described above. Copies you exported yourself, and earlier device backups, are not affected.'
     },
     {
       title: 'This website',
@@ -108,7 +112,7 @@
       <div class="policy">
         <header class="policy-head">
           <h2 class="serif">Privacy policy</h2>
-          <p class="updated">Last updated: December 10, 2026</p>
+          <p class="updated">Last updated: December 12, 2026</p>
         </header>
         <ol class="blocks">
           {#each policyBlocks as block, index (block.title)}
