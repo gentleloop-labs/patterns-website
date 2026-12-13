@@ -103,6 +103,8 @@ Preferences for symmetry, order, or a satisfying finish are common. The pattern 
 
 Describe the function as well as the action: "I repeat this until the feeling changes," not only "I arrange things." That distinction helps a clinician understand whether the driver is incompleteness, fear of harm, a tic-like urge, perfectionism, or something else. You do not need to settle the category before asking for help.
 
+If you keep a record to bring to that conversation, [Patterns](/get), the app we make, is designed for short entries: what felt wrong, what the urge asked for, what you did. An imperfect entry still counts as a complete one.
+
 ## Sources
 
 - [International OCD Foundation: “Just Right” OCD Symptoms](https://iocdf.org/wp-content/uploads/2018/06/Just-Right-OCD-Fact-Sheet-2.pdf)

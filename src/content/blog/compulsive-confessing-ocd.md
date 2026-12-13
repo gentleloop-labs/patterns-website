@@ -58,7 +58,7 @@ If an event has real consequences, seek the relevant professional or practical a
 
 For compulsive confessing, a clinician might help someone identify a proportionate disclosure or apology and then practice leaving out the *extra* retelling meant only to settle doubt. The exposure is allowing uncertainty about how the first conversation was received, while continuing with ordinary life. This is an illustration, not a universal instruction to stay silent. Treatment should preserve genuine honesty and needed repair.
 
-It can also help to notice the urge without writing out every disputed detail. A brief note such as “I wanted to repeat a resolved conversation to feel certain” may show the pattern. Patterns can help record that response, but repeatedly editing the entry until it proves you told the story correctly can become another ritual. See [when an OCD app becomes a compulsion](/blog/when-an-ocd-app-becomes-a-compulsion).
+It can also help to notice the urge without writing out every disputed detail. A brief note such as “I wanted to repeat a resolved conversation to feel certain” may show the pattern. [Patterns](/get), the app we make, can help record that response, but repeatedly editing the entry until it proves you told the story correctly can become another ritual. See [when an OCD app becomes a compulsion](/blog/when-an-ocd-app-becomes-a-compulsion).
 
 The goal is not to become less caring or less truthful. It is to let a necessary conversation be a conversation, instead of an endless attempt to obtain a verdict that no other person can guarantee.
 

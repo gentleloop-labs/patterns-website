@@ -106,6 +106,8 @@ The exposure was leaving small inaccuracies uncorrected on purpose. It felt genu
 
 You do not become a worse person. As far as I can tell you become a slightly more relaxed one who is now able to be honest because it matters rather than because the alarm is going.
 
+If you would like to notice how often the correcting happens, a short note in [Patterns](/get), the app I build, can hold that quietly, without becoming another confession.
+
 ## Sources
 
 - Abramowitz, J. S., & Jacoby, R. J. (2014). Scrupulosity: A cognitive-behavioral analysis and implications for treatment. *Journal of Obsessive-Compulsive and Related Disorders*, 3(2), 140-149.

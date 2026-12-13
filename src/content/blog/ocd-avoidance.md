@@ -100,6 +100,8 @@ Seeing it written down did not change anything by itself. What it did was make t
 
 If you recognize this and it is affecting how you live, that is worth describing to a qualified professional, in plain language, with the specific things you no longer do.
 
+That list can live anywhere that feels comfortable. [Patterns](/get), the app I build, has a private journal that works well for it. The most useful part is simply seeing it written down.
+
 ## Sources
 
 - [International OCD Foundation: What Is OCD?](https://iocdf.org/about-ocd/)

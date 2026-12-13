@@ -55,7 +55,7 @@ A distracted film is not a failed film. A walk with an unwanted thought is still
 
 This distinction matters because OCD can recruit even a helpful idea into a rule: *I must finish the book without any intrusive thoughts, or I have not really read it.* That rule gives the thought more authority over the activity. The [International OCD Foundation's guide to the OCD cycle](https://iocdf.org/resource/the-ocd-cycle/) explains why rituals that briefly relieve distress can keep a loop going.
 
-If you keep notes to see what happened, a short description may be enough: “I paused the game, checked the same thing several times, and found it hard to return.” Patterns can help record an observation for later discussion, but it cannot tell you whether a hobby was done correctly. Repeatedly reviewing the entry for certainty could become another check.
+If you keep notes to see what happened, a short description may be enough: “I paused the game, checked the same thing several times, and found it hard to return.” [Patterns](/get), the app we make, can help record an observation for later discussion, but it cannot tell you whether a hobby was done correctly. Repeatedly reviewing the entry for certainty could become another check.
 
 ## What else might be going on?
 

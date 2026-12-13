@@ -72,7 +72,7 @@ You do not need to determine alone whether every breath or pause “counts” as
 
 If you do not yet have care, our guide to [finding an OCD therapist](/blog/how-to-find-an-ocd-therapist) includes questions about ERP experience. A clinician can help you decide whether mindful awareness supports your treatment or whether a particular exercise has become part of the loop.
 
-Patterns can be used to jot down that broad observation between sessions, not to score how “mindful” you were. Repeatedly checking an entry to confirm you practiced correctly can turn a journal into a ritual too. We discuss that boundary in [when an OCD app becomes a compulsion](/blog/when-an-ocd-app-becomes-a-compulsion). The goal is more freedom to return to your life, not one more practice to perform perfectly.
+[Patterns](/get), the app we make, can be used to jot down that broad observation between sessions, not to score how “mindful” you were. Repeatedly checking an entry to confirm you practiced correctly can turn a journal into a ritual too. We discuss that boundary in [when an OCD app becomes a compulsion](/blog/when-an-ocd-app-becomes-a-compulsion). The goal is more freedom to return to your life, not one more practice to perform perfectly.
 
 ## Sources
 

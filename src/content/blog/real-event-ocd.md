@@ -114,6 +114,8 @@ The other thing that landed hard was realising I no longer had access to the ori
 
 I still think about it occasionally. It is now roughly the size of the thing it was, which took a long time and is enough.
 
+If the nightly review is where you are now, a short note of when it started and what you did can make it easier to describe. [Patterns](/get), the app I build, keeps that kind of note private on your phone, for whenever you are ready to talk about it.
+
 ## Sources
 
 - [International OCD Foundation: What is OCD?](https://iocdf.org/about-ocd/)

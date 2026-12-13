@@ -66,7 +66,7 @@ It can be tempting to turn “good enough” into another rule that must be appl
 
 If you want to bring this up in therapy, you do not need a perfect account of every edit. A few lines can be enough: what the task was, what you feared or felt, what you did in response, and what it cost you in time or attention. For example: “I revised a routine message for forty minutes because each version still felt wrong. After sending it, I replayed the wording.”
 
-Patterns can hold a brief note like that. It cannot decide whether a task meets its real-world standard or diagnose why you repeated it. If recording the event becomes another exercise in getting every detail exactly right, a shorter note and a return to your day may better serve the original purpose of the record.
+[Patterns](/get), the app we make, can hold a brief note like that. It cannot decide whether a task meets its real-world standard or diagnose why you repeated it. If recording the event becomes another exercise in getting every detail exactly right, a shorter note and a return to your day may better serve the original purpose of the record.
 
 ## Sources
 

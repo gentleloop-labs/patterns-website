@@ -131,6 +131,8 @@ I did not say every thought out loud on the first visit. I said enough of the pa
 
 If you have been preparing to be believed, you can trade that for a few written examples and a willingness to describe the response, not just the content. The content is what OCD uses for bait. The response is what an assessment is for.
 
+Those written examples can live wherever suits you. [Patterns](/get), the app I build, is one private option, and it lets you look back across entries before an appointment.
+
 ## Sources
 
 - [International OCD Foundation: How Is OCD Diagnosed?](https://iocdf.org/about-ocd/how-is-ocd-diagnosed/)

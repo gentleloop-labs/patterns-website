@@ -78,7 +78,7 @@ You do not need to arrive at an appointment with the right acronym. Bring a few 
 
 If a relationship is strained, describe the specific behavior and its impact rather than diagnosing the other person. “We repeatedly miss deadlines because the task has to be redone in one exact way” gives a clinician more to work with than “my partner is OCPD.”
 
-Patterns can hold brief examples for an appointment, but it cannot diagnose OCD or OCPD. The useful next step is an assessment of the difficulties you want help with, even if the label is still uncertain.
+[Patterns](/get), the app we make, can hold brief examples for an appointment, but it cannot diagnose OCD or OCPD. The useful next step is an assessment of the difficulties you want help with, even if the label is still uncertain.
 
 ## Sources
 

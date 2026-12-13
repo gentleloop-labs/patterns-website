@@ -87,7 +87,7 @@ If you are looking for care, our guide to [finding an OCD therapist](/blog/how-t
 
 A brief process description can be more helpful than a transcript of every argument: “When I need to choose something, I compare hypothetical outcomes for hours. I reach a conclusion, feel relieved, then reopen the same question.”
 
-If you use Patterns, a short note about the trigger, response, and impact can give you something concrete to discuss. You do not need to archive every branch of the debate or keep updating an entry until it feels complete. Our guide to [when an OCD app becomes a compulsion](/blog/when-an-ocd-app-becomes-a-compulsion) discusses that boundary.
+If you use [Patterns](/get), the app we make, a short note about the trigger, response, and impact can give you something concrete to discuss. You do not need to archive every branch of the debate or keep updating an entry until it feels complete. Our guide to [when an OCD app becomes a compulsion](/blog/when-an-ocd-app-becomes-a-compulsion) discusses that boundary.
 
 A useful conversation with a clinician can start before you have found the perfect explanation. Describing what the thinking asks you to keep doing is enough to begin.
 

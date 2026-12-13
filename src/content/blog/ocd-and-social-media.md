@@ -72,7 +72,7 @@ Deleting all social accounts may be useful for someone who simply wants less tim
 
 If you already have an ERP plan, bring the online ritual to your clinician. Be specific about what you search, what you hope the result will prove, and what happens when you try to stop. For someone without an assessment, our guide to [finding an OCD therapist](/blog/how-to-find-an-ocd-therapist) offers questions to ask about ERP experience.
 
-Patterns is intended as a brief journal and companion, not another place to check whether a thought is safe. One concise note about an urge and your response can be useful; repeatedly reviewing the entry for certainty may not be. We discuss that distinction in [when an OCD app becomes a compulsion](/blog/when-an-ocd-app-becomes-a-compulsion).
+[Patterns](/get), the app we make, is intended as a brief journal and companion, not another place to check whether a thought is safe. One concise note about an urge and your response can be useful; repeatedly reviewing the entry for certainty may not be. We discuss that distinction in [when an OCD app becomes a compulsion](/blog/when-an-ocd-app-becomes-a-compulsion).
 
 ## Sources
 

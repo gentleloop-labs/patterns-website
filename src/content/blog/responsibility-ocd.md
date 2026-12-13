@@ -131,6 +131,8 @@ It is worth discussing this pattern with a qualified professional when checking,
 
 You do not need to decide whether the responsibility is "real enough" before seeking an assessment. Sorting ordinary responsibility from an OCD demand is part of the work, not an exam you must pass first.
 
+If it helps to write that chain down before an appointment, [Patterns](/get), the app I build, has a private journal for it. Having the steps on the page can make the conversation easier to begin.
+
 ## Sources
 
 - [International OCD Foundation: What Is OCD?](https://iocdf.org/about-ocd/)

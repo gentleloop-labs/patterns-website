@@ -62,7 +62,7 @@ There is no universal number of checks that separates responsible driving from a
 
 That work should be tailored to the person and their driving circumstances. It does not mean distracting yourself on the road, refusing a necessary safety check, or ignoring evidence of a collision. If the fear has made driving difficult, [finding an OCD therapist](/blog/how-to-find-an-ocd-therapist) is a more useful next step than inventing a road exposure on your own.
 
-Patterns can help record the *process* in a brief entry: a trigger, the urge to check, what you did, and how the urge changed. It cannot verify a journey or settle whether an accident occurred. If logging becomes another way to reconstruct every second of a drive, the tool may have joined the ritual; see [when an OCD app becomes a compulsion](/blog/when-an-ocd-app-becomes-a-compulsion).
+[Patterns](/get), the app we make, can help record the *process* in a brief entry: a trigger, the urge to check, what you did, and how the urge changed. It cannot verify a journey or settle whether an accident occurred. If logging becomes another way to reconstruct every second of a drive, the tool may have joined the ritual; see [when an OCD app becomes a compulsion](/blog/when-an-ocd-app-becomes-a-compulsion).
 
 The useful question to bring to a professional is not “Can I prove nothing happened?” It is “What happens after the doubt appears, and how much of my life is spent trying to make it disappear?”
 

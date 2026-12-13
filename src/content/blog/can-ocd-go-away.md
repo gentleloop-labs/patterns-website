@@ -100,7 +100,7 @@ Brief, scheduled reflection can make gradual change easier to see. Repeatedly me
 
 If tracking is useful, keep it limited and functional. A weekly note might cover time spent on compulsions, avoided activities, response-prevention practice, and one part of life that reopened. Agreeing on the measure and review schedule with a therapist can reduce improvised checking.
 
-Patterns can hold those notes privately, but it cannot determine whether someone is recovered or replace clinical care. If logging starts to feel compulsory, pause and read [when an OCD app becomes a compulsion](/blog/when-an-ocd-app-becomes-a-compulsion).
+[Patterns](/get), the app we make, can hold those notes privately, but it cannot determine whether someone is recovered or replace clinical care. If logging starts to feel compulsory, pause and read [when an OCD app becomes a compulsion](/blog/when-an-ocd-app-becomes-a-compulsion).
 
 ## When to seek more help
 

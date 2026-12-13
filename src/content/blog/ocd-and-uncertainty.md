@@ -69,7 +69,7 @@ Some approaches to ERP focus on learning that doubt and discomfort can be tolera
 
 If you want to describe this experience to a clinician, it may help to note one broad sequence: the trigger, the urge to get certainty, the response you made, and whether that response expanded or narrowed what you could do next. You do not need a complete log of every thought. For some people, recording every doubt or repeatedly rereading entries becomes another ritual.
 
-Patterns can be used for a brief journal entry or to notice recurring responses between appointments. It cannot determine whether a doubt is OCD, and it should not become a tool for proving that you handled uncertainty “correctly.” The point of noticing a pattern is to make more room for ordinary life, not to win an argument with every thought.
+[Patterns](/get), the app we make, can be used for a brief journal entry or to notice recurring responses between appointments. It cannot determine whether a doubt is OCD, and it should not become a tool for proving that you handled uncertainty “correctly.” The point of noticing a pattern is to make more room for ordinary life, not to win an argument with every thought.
 
 ## Sources
 

@@ -66,7 +66,7 @@ This takes care on both sides. Abruptly withholding all information is not suppo
 
 You do not need a detailed record of every altered plan. One example can be enough for reflection or a therapy conversation: “When the meeting moved, I checked the calendar once, then spent half an hour asking whether my manager was unhappy with me.” That separates the useful adjustment from the extra cycle.
 
-Patterns can hold a short private note about the trigger and response if that helps you spot a recurring theme. It cannot tell you why someone changed plans or certify that the new plan is safe. Repeatedly editing an entry until it feels complete could become another ritual, so the note should serve understanding rather than proof.
+[Patterns](/get), the app we make, can hold a short private note about the trigger and response if that helps you spot a recurring theme. It cannot tell you why someone changed plans or certify that the new plan is safe. Repeatedly editing an entry until it feels complete could become another ritual, so the note should serve understanding rather than proof.
 
 If this pattern is regularly taking time away from work, relationships, or activities you value, an OCD-informed professional can help assess it. [Exposure and response prevention](/erp) is a structured treatment for OCD, but a blog cannot design a plan for your particular responsibilities or risks. The [IOCDF's guidance on uncertain times](https://iocdf.org/ocd-finding-help/managing-ocd-in-difficult-times/navigating-uncertain-times/) also acknowledges that real-life changes sometimes call for flexible adjustments, including to treatment.
 

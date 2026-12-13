@@ -97,6 +97,8 @@ What eventually gave it away was not the fear. It was noticing the *rules*. The 
 
 If you have been treating your OCD as anxiety, you have probably been given a lot of advice that quietly made it worse. That is not your failure and it is not your therapist's malice. It is a naming problem with real consequences.
 
+Noticing the rules is also the idea behind [Patterns](/get), the app I build: it asks what you did in response, not only how anxious you felt. Those notes can be a helpful thing to bring to an assessment.
+
 ## Sources
 
 - [NIMH: Obsessive-Compulsive Disorder](https://www.nimh.nih.gov/health/topics/obsessive-compulsive-disorder-ocd)

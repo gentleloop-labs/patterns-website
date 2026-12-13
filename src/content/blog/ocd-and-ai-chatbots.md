@@ -68,7 +68,7 @@ It can help to tell a therapist what happens before and after the prompts: what 
 
 ## Where Patterns fits, and where it does not
 
-Patterns is a private journal and OCD tracker, not a chatbot. It does not answer whether an intrusive thought is safe or whether you have performed an exposure perfectly. If you want to notice a digital reassurance loop, a short note such as “Asked AI the same fear three ways; felt better briefly; wanted to ask again” may be enough to discuss later.
+[Patterns](/get), the app we make, is a private journal and OCD tracker, not a chatbot. It does not answer whether an intrusive thought is safe or whether you have performed an exposure perfectly. If you want to notice a digital reassurance loop, a short note such as “Asked AI the same fear three ways; felt better briefly; wanted to ask again” may be enough to discuss later.
 
 Repeatedly checking that note, editing the count until it feels exact, or using the app to grade your response could become another ritual. Our article on [when an OCD app becomes a compulsion](/blog/when-an-ocd-app-becomes-a-compulsion) covers that boundary. The aim is not to replace one certainty machine with another. It is to notice what the loop is asking you to do, then make room for a response guided by your values and, when relevant, your treatment plan.
 

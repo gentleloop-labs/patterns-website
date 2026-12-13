@@ -90,6 +90,8 @@ The week my therapist asked me to tally it was genuinely shocking. Not the conte
 
 Catching it early was the hard part, and it stayed hard for months. Rumination does not announce itself. It starts as one reasonable-sounding question and you are twenty minutes in before you notice you are not thinking, you are checking.
 
+If you would like to try the tally yourself, [Patterns](/get), the app I build, can hold a quick note each time you catch it, without writing out the content. Seeing the volume written down can be surprising, and useful.
+
 ## Sources
 
 - [International OCD Foundation: Mental compulsions and "Pure O"](https://iocdf.org/about-ocd/)

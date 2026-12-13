@@ -141,6 +141,8 @@ If low mood or loss of interest continues beyond an OCD spike, [our guide to OCD
 
 Further assessment does not cancel the work you have already done. Treatment can be adjusted, refreshed, or intensified. NICE recommends matching treatment intensity to impairment, response, preference, and clinical context, and the NHS notes that specialist care may be appropriate when standard talking therapy and medication have not brought symptoms under control.
 
+If you have been keeping a record during treatment, a few recent entries can help show a clinician what has changed. [Patterns](/get), the app we make, can hold those notes privately so they are ready when you need them.
+
 If you may be in immediate danger or unable to stay safe, contact local emergency services or use [Find A Helpline](https://findahelpline.com/) to locate crisis support in your country. Patterns is not a crisis service.
 
 ## Recovery is a direction, not a perfect record

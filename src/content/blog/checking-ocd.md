@@ -94,6 +94,8 @@ Stopping was awful for about two weeks. Leaving the house genuinely felt like an
 
 Nothing burned down. It never does, but that is not really the point either, because a run of good outcomes is just more evidence and OCD is not short of evidence. What changed was that the doubt stopped requiring anything from me.
 
+If you would like somewhere to note the urge to go back, [Patterns](/get), the app I build, keeps a short private record of the trigger and what you did. It is not there to confirm the door is locked. It is there so the pattern is easier to see over time.
+
 ## Sources
 
 - van den Hout, M., & Kindt, M. (2003). Repeated checking causes memory distrust. *Behaviour Research and Therapy*, 41(3), 301-316.

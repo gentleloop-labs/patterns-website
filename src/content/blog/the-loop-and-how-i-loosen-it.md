@@ -86,3 +86,7 @@ related: [compulsion-delay-technique, what-is-erp-exposure-response-prevention]
   delayed compulsion, one thought named instead of obeyed - and let the wave do what
   waves do. I still practise this. That is not a failure; it is the practice.
 </p>
+<p>
+  If you would like a place to write the loop down, <a href="/get">Patterns</a> is
+  the app I build for exactly that: a quiet spot to turn the wall back into steps.
+</p>

@@ -67,7 +67,7 @@ If you have an existing treatment plan, tell your clinician about the new concer
 
 ## Track the pattern, not every thought
 
-A short record can help you notice whether rituals are taking more time, whether you are avoiding valued activities, and what responses you are practicing. It does not need to inventory every intrusive thought. Patterns can support this kind of brief reflection, but it cannot determine a diagnosis, tell you whether a new thought is an OCD theme, or replace professional care.
+A short record can help you notice whether rituals are taking more time, whether you are avoiding valued activities, and what responses you are practicing. It does not need to inventory every intrusive thought. [Patterns](/get), the app we make, can support this kind of brief reflection, but it cannot determine a diagnosis, tell you whether a new thought is an OCD theme, or replace professional care.
 
 If the act of recording becomes an attempt to prove you have the “right” subtype, step back and discuss it with a clinician. The goal is not a flawless map of your mind. It is to spend less of your life governed by the cycle.
 

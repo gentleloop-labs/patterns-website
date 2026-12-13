@@ -57,6 +57,8 @@ For a listener, a helpful response is curiosity without interrogation: “What w
 
 The better description leaves room for the full range of experiences without treating every habit as a symptom. OCD can be assessed and treated, including with [exposure and response prevention](/erp). An article cannot tell anyone whether they have it. It can make the conversation less trapped by the image of a tidy shelf.
 
+If you are still finding the words for your own experience, [Patterns](/get), the app we make, offers a private place to note what happens and how you respond. Seeing it in plain terms can make it easier to explain to someone else.
+
 ## Sources
 
 - [National Institute of Mental Health: Obsessive-Compulsive Disorder](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over)

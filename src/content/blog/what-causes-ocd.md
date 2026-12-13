@@ -89,7 +89,7 @@ The most helpful next question is often not *Why did this begin?* but *What is h
 
 If symptoms are distressing or interfering with life, a qualified professional can assess them in context. An [OCD assessment](/blog/what-happens-during-an-ocd-assessment) is about understanding the present pattern, including possible conditions that can look similar, not extracting a perfect origin story. An OCD-informed clinician can then discuss treatment options. The IOCDF and [NHS treatment guidance](https://www.nhs.uk/mental-health/conditions/obsessive-compulsive-disorder-ocd/treatment/) identify ERP as an established psychological treatment for OCD.
 
-Patterns can help you jot down a brief observation and notice change over time if that serves your care. It cannot tell you what caused OCD, diagnose you, or replace an assessment. If recording turns into repeated checking for the "right" explanation, [set a boundary around app use](/blog/when-an-ocd-app-becomes-a-compulsion) and bring that pattern to your clinician.
+[Patterns](/get), the app we make, can help you jot down a brief observation and notice change over time if that serves your care. It cannot tell you what caused OCD, diagnose you, or replace an assessment. If recording turns into repeated checking for the "right" explanation, [set a boundary around app use](/blog/when-an-ocd-app-becomes-a-compulsion) and bring that pattern to your clinician.
 
 You are allowed to seek help without first solving the whole story of how OCD began.
 

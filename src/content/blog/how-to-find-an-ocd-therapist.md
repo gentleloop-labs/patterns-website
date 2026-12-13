@@ -136,6 +136,8 @@ You can adapt this without explaining your whole history:
 
 Send it to a small number of plausible providers, choose the best-supported next step, and let the first consultation give you more information. The goal is a competent, workable match, not certainty before you begin.
 
+While you wait for that first appointment, a few written examples can make it easier to describe what is happening. [Patterns](/get), the app we make, is one private place to keep them, alongside whatever care you find.
+
 ## Sources
 
 - [International OCD Foundation: How to Find the Right Therapist](https://iocdf.org/ocd-finding-help/how-to-find-the-right-therapist/)

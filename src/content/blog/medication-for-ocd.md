@@ -132,7 +132,7 @@ Bring a concise list of current medicines, major health conditions, previous tri
 
 ## A practical way to use Patterns alongside care
 
-Patterns is a private journal and OCD companion, not a medication manager or a substitute for a prescriber. If you choose to use it during treatment, keep the role narrow: record an agreed weekly check-in, note meaningful side effects or functioning changes, and bring a short summary to an appointment.
+[Patterns](/get), the app we make, is a private journal and OCD companion, not a medication manager or a substitute for a prescriber. If you choose to use it during treatment, keep the role narrow: record an agreed weekly check-in, note meaningful side effects or functioning changes, and bring a short summary to an appointment.
 
 Do not use the app to decide whether to change a dose, repeatedly check whether the medicine is working, or seek certainty after each intrusive thought. Medication decisions stay with a qualified professional. The record is there to support a conversation and show the broader pattern, then let you return to your day.
 

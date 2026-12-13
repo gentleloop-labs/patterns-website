@@ -71,7 +71,7 @@ Sleep may need a separate treatment plan too. The [NHS guidance on insomnia](htt
 
 A brief note can help a clinician understand what happened: *I completed the normal check, returned four times, then spent twenty minutes reviewing it in bed.* That says more than a demand to reconstruct every minute of the night.
 
-If you use Patterns or another journal, record enough to make the pattern discussable and then put the phone away. Rechecking the entry, repeatedly calculating hours slept, or trying to prove that a night “counted” can recruit tracking into the same loop. Our article on [when an OCD app becomes a compulsion](/blog/when-an-ocd-app-becomes-a-compulsion) offers a way to think about that boundary.
+If you use [Patterns](/get), the app we make, or another journal, record enough to make the pattern discussable and then put the phone away. Rechecking the entry, repeatedly calculating hours slept, or trying to prove that a night “counted” can recruit tracking into the same loop. Our article on [when an OCD app becomes a compulsion](/blog/when-an-ocd-app-becomes-a-compulsion) offers a way to think about that boundary.
 
 You do not need to determine by yourself whether every sleepless hour was caused by OCD. If sleep or rituals are regularly interfering with your days, an OCD-informed professional and a healthcare clinician can help assess both sides of the problem.
 

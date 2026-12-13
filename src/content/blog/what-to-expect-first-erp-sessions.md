@@ -153,6 +153,8 @@ Ask questions if the work remains vague. If treatment consists only of discussin
 
 The early sessions do not have to feel easy. They should make the treatment less mysterious. You should know what cycle you are working on, why a practice was chosen, and what response you are learning not to organise your life around.
 
+Practice between sessions is easier to discuss when you have a short record of it. [Patterns](/get), the app we make, is one private place to keep that alongside your therapist's plan.
+
 ## Sources
 
 - [International OCD Foundation: Exposure and Response Prevention](https://iocdf.org/about-ocd/ocd-treatment-guide/erp/)

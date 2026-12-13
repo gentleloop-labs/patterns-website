@@ -67,7 +67,7 @@ If you are unsure whether an action is a value-led practice, ordinary precaution
 
 ## A small note on tracking
 
-If you use Patterns, you can briefly note the trigger and the response you chose, then return to your day. The app cannot decide whether a thought is “safe” or diagnose magical thinking OCD. Repeatedly logging the same thought to prove it has no meaning may become part of the cycle. The more useful observation is whether rituals and avoidance are taking up less of your life over time.
+If you use [Patterns](/get), the app we make, you can briefly note the trigger and the response you chose, then return to your day. The app cannot decide whether a thought is “safe” or diagnose magical thinking OCD. Repeatedly logging the same thought to prove it has no meaning may become part of the cycle. The more useful observation is whether rituals and avoidance are taking up less of your life over time.
 
 ## Sources
 

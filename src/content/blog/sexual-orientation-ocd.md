@@ -94,6 +94,8 @@ What I can speak to is the structure, because it is identical to mine in every r
 
 The other thing I recognise is the specific shame of the compulsion being unspeakable. Every OCD theme with taboo content carries this, and it means people wait years before telling anyone, and often the first thing they say is not the actual symptom but something adjacent that feels safer. If that is where you are: the clinicians who treat OCD have heard this theme many, many times. It is one of the most common presentations there is. It is not the thing about you that will surprise them.
 
+When you are ready to tell someone, a few written examples of the checking can say what is hard to say out loud. [Patterns](/get), the app I build, keeps notes like that private on your phone until then.
+
 ## Sources
 
 - [International OCD Foundation: Sexual orientation obsessions](https://iocdf.org/about-ocd/)

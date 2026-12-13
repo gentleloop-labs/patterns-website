@@ -67,6 +67,8 @@ A clinician trained in [exposure and response prevention (ERP)](/erp) can help i
 
 The goal of naming the loop is not to prove you never need anyone. It is to make more room for support that connects you to someone, instead of making both of you answer OCD's next question.
 
+If you would like to notice the shared loop privately before raising it, [Patterns](/get), the app we make, can hold a brief note of what you asked for and how it felt afterwards. That record stays yours.
+
 ## Sources
 
 - [NHS: Symptoms of obsessive-compulsive disorder](https://www.nhs.uk/mental-health/conditions/obsessive-compulsive-disorder-ocd/symptoms/)

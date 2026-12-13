@@ -60,7 +60,7 @@ A calmer conversation before the trip may be more useful than inventing a respon
 
 ## A small note, then back to the trip
 
-If it would help you remember the pattern, Patterns can hold a brief note such as: “Checked the booking again after it was confirmed; wanted reassurance; returned to the planned activity.” The app keeps personal entries on your device. It does not judge whether the check was necessary or turn a journey into a treatment score. You can [explore Patterns](/get) if a private record would be useful between appointments.
+If it would help you remember the pattern, Patterns, the app we make, can hold a brief note such as: “Checked the booking again after it was confirmed; wanted reassurance; returned to the planned activity.” The app keeps personal entries on your device. It does not judge whether the check was necessary or turn a journey into a treatment score. You can [explore Patterns](/get) if a private record would be useful between appointments.
 
 You also do not need to document every stop. Repeatedly reviewing the entry to prove that you traveled “correctly” could become another check. Our article on [when an OCD app becomes a compulsion](/blog/when-an-ocd-app-becomes-a-compulsion) is a useful boundary for that.
 

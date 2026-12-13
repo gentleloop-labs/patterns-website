@@ -112,6 +112,8 @@ The other part I recognize is the rulebook. A check that only counts if you paid
 
 If you have been treating this as a medical mystery for years, and the tests keep coming back, and the relief lasts an afternoon, the pattern is worth describing to someone who can hear both the body and the ritual. You do not have to arrive already knowing which label it is. You have to arrive with what you do when the sensation shows up.
 
+If it would help to bring that to an appointment, [Patterns](/get), the app I build, can hold a short note of the sensation, the check, and how long the relief lasted. A few of those notes can make the pattern easier to describe to a clinician.
+
 If a symptom is new, worsening, or would make a reasonable person seek care, seek care. If you might be in danger, or the hopelessness is about wanting to be gone rather than about an unanswered diagnosis, use local emergency or crisis services rather than an OCD article to evaluate it.
 
 ## Sources

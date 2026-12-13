@@ -96,7 +96,7 @@ For colleagues and managers, the starting point is ordinary respect: ask what wo
 
 If work is becoming difficult, you do not need to solve every question about disclosure today. A first step might be noting one repeating loop, the task it affects, and the actual work standard involved. Keep the note brief. Reconstructing every thought and every possible mistake can itself become a ritual.
 
-If the pattern is consuming substantial time, causing distress, or limiting your work, seek an assessment from an OCD-informed professional. They can help distinguish OCD from other possibilities and build a treatment plan around your real responsibilities. Patterns can help you record a concise example to discuss in care; it cannot diagnose OCD or decide whether an employer must provide a particular adjustment.
+If the pattern is consuming substantial time, causing distress, or limiting your work, seek an assessment from an OCD-informed professional. They can help distinguish OCD from other possibilities and build a treatment plan around your real responsibilities. [Patterns](/get), the app we make, can help you record a concise example to discuss in care; it cannot diagnose OCD or decide whether an employer must provide a particular adjustment.
 
 If you may be in immediate danger or unable to stay safe, contact local emergency services or use [Find A Helpline](https://findahelpline.com/) for crisis support in your country. Patterns is not a crisis service.
 

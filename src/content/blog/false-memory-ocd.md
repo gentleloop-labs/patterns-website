@@ -58,7 +58,7 @@ Avoid using a blog, a quiz, or an app as a verdict on a disputed memory. That ca
 
 When memory doubt is the trigger, treatment may address the extra replay, repeated requests for confirmation, or unnecessary searches for proof. An example might be leaving a routine message thread alone after an ordinary review and returning to a chosen activity despite uncertainty. The aim is not to declare a memory false or to ignore a genuine concern. The clinician and patient decide what reasonable action, if any, is needed before targeting the ritual.
 
-A short Patterns entry may help someone notice “I reviewed the same event again because doubt returned.” It cannot verify a memory. If entering details becomes a way to reconstruct the event perfectly, the journal may join the loop; our article on [when an OCD app becomes a compulsion](/blog/when-an-ocd-app-becomes-a-compulsion) explains that risk.
+In [Patterns](/get), the app we make, a short entry may help someone notice “I reviewed the same event again because doubt returned.” It cannot verify a memory. If entering details becomes a way to reconstruct the event perfectly, the journal may join the loop; our article on [when an OCD app becomes a compulsion](/blog/when-an-ocd-app-becomes-a-compulsion) explains that risk.
 
 You do not need to solve the historical question before describing the present pattern to a professional. “I keep checking my memory, feel better briefly, and then start over” is useful information on its own.
 

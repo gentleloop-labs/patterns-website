@@ -67,7 +67,7 @@ Sometimes the trigger passes too quickly to name. You may only realize that you 
 
 Those questions are for occasional reflection, not for interrogating every thought. Repeatedly trying to identify the “real” trigger can become its own certainty hunt. One brief example may be enough to help you or an OCD-informed clinician see the pattern: “After I saw the unread message, I checked the conversation six times.”
 
-This is also where Patterns can be useful. A short private entry can connect a cue with the response that followed, so a repeated loop is easier to recognize across days. The app does not decide whether something is an OCD trigger, diagnose you, or require a complete record of your thoughts. If recording begins to feel compulsory, doing less may be more useful than collecting a perfect log. Our [guide to what Patterns is](/blog/what-is-patterns-ocd-app) explains that boundary.
+This is also where [Patterns](/get), the app we make, can be useful. A short private entry can connect a cue with the response that followed, so a repeated loop is easier to recognize across days. The app does not decide whether something is an OCD trigger, diagnose you, or require a complete record of your thoughts. If recording begins to feel compulsory, doing less may be more useful than collecting a perfect log. Our [guide to what Patterns is](/blog/what-is-patterns-ocd-app) explains that boundary.
 
 ## You do not have to make life trigger-free
 

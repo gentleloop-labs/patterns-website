@@ -136,6 +136,8 @@ OCD can make every conversation about symptoms. Preserve time in which you relat
 
 Supporters also need rest, privacy, relationships, and help of their own. Resentment and exhaustion are signals that the current arrangement needs attention, not proof that you do not care. Family education, a carers' group, or your own therapist may help you respond more consistently.
 
+If the person you support would like a private place to notice their own loops, [Patterns](/get), the app we make, is built for that. Their entries stay on their device, which leaves room for support that is about connection rather than review.
+
 ## When safety changes the response
 
 Reducing reassurance is not a rule to ignore genuine safety information. If the person may be in immediate danger, cannot stay safe, is experiencing a medical emergency, or has expressed intent to harm themselves or someone else, seek urgent professional help. Contact local emergency services or use [Find A Helpline](https://findahelpline.com/) to find crisis support by country.

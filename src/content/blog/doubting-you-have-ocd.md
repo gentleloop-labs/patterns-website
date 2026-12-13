@@ -68,7 +68,7 @@ If a clinician identifies an OCD loop around diagnosis doubt, treatment may addr
 
 The point is not to replace “I definitely do not have OCD” with “I definitely do.” Either statement can become a reassurance target. A qualified professional can help with both tasks: assessing what best explains the symptoms and noticing when repeated attempts to recheck that conclusion are keeping the person stuck.
 
-Patterns can be used to note a brief sequence such as “I saw a mismatching example, searched for an hour, felt better, then searched again.” It cannot confirm a diagnosis. If using the app turns into repeatedly scoring or reviewing yourself for proof, it may be part of the same cycle; see [when an OCD app becomes a compulsion](/blog/when-an-ocd-app-becomes-a-compulsion).
+[Patterns](/get), the app we make, can be used to note a brief sequence such as “I saw a mismatching example, searched for an hour, felt better, then searched again.” It cannot confirm a diagnosis. If using the app turns into repeatedly scoring or reviewing yourself for proof, it may be part of the same cycle; see [when an OCD app becomes a compulsion](/blog/when-an-ocd-app-becomes-a-compulsion).
 
 You are allowed to seek help without arriving with a perfect label. Describing what happens before and after the doubt is enough to begin a useful conversation.
 

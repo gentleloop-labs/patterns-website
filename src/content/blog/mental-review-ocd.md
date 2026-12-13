@@ -65,7 +65,7 @@ An OCD-informed therapist can help make the difference between an intrusive thou
 
 You do not have to tell a therapist every detail of the replay to explain the pattern. A short description can be enough: “After a conversation, I spend an hour reconstructing my words to make sure I did not do something wrong. I feel better briefly, then start again.” A clinician can ask for the details that matter without turning the appointment into another certainty test.
 
-If you use Patterns, a brief note about the trigger and the response may help you notice repetition over time. Recording the full memory repeatedly, rating whether you are finally certain, or checking your old entries for proof can pull a journal into the same loop. Our guide to [when an OCD app becomes a compulsion](/blog/when-an-ocd-app-becomes-a-compulsion) explores that boundary.
+If you use [Patterns](/get), the app we make, a brief note about the trigger and the response may help you notice repetition over time. Recording the full memory repeatedly, rating whether you are finally certain, or checking your old entries for proof can pull a journal into the same loop. Our guide to [when an OCD app becomes a compulsion](/blog/when-an-ocd-app-becomes-a-compulsion) explores that boundary.
 
 Mental review can be exhausting precisely because it looks like you are trying to be careful. Naming the process does not mean dismissing what matters to you. It gives you and a clinician a more useful question: what response is this thought asking for, and is that response helping you live your life?
 

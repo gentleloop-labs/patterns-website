@@ -143,6 +143,8 @@ Seeing those hours as behavior changed the question. Instead of asking what the 
 
 If repeated searching has become part of your own cycle, reading one more article may not produce the certainty you want. You can take what is useful here, write down the pattern in plain language, and bring it to a qualified professional.
 
+If you would like somewhere private to write that down, [Patterns](/get), the app I build, keeps short notes on your phone. It cannot tell you whether you have OCD, but it can hold what you noticed until you are ready to share it with someone who can.
+
 If you believe you may act on a thought or someone is in immediate danger, seek urgent help from local emergency services or a crisis service rather than using an OCD article to evaluate the risk.
 
 ## Sources

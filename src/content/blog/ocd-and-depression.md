@@ -69,13 +69,13 @@ When looking for care, ask whether a clinician can assess both OCD and mood symp
 
 Thoughts about self-harm or suicide need careful, human assessment. Some people with OCD experience unwanted, frightening intrusive thoughts about harm, while depression can involve suicidal thinking; a blog post or app cannot reliably distinguish a person's immediate risk. If you may act on thoughts of suicide, have a plan, feel unable to stay safe, or are unsure you can stay safe, seek urgent help now.
 
-Contact local emergency services, go to an emergency department, or use [Find A Helpline](https://findahelpline.com/) to locate crisis support in your country. If possible, tell a trusted person nearby that you need them to stay with you while you get help. Do not wait for a routine appointment or use a symptom tracker to decide whether the situation is serious enough. Patterns is not a crisis service.
+Contact local emergency services, go to an emergency department, or use [Find A Helpline](https://findahelpline.com/) to locate crisis support in your country. If possible, tell a trusted person nearby that you need them to stay with you while you get help. Do not wait for a routine appointment or use a symptom tracker to decide whether the situation is serious enough. Patterns, the journal app we make, is not a crisis service.
 
 For non-urgent but persistent changes in mood, interest, energy, sleep, or functioning, make an appointment with a healthcare professional. You do not need to arrive with a complete explanation. A short account of what has changed is enough to start.
 
 ## A note about tracking
 
-Patterns can help you record broad changes between appointments: how much time OCD took, whether you avoided activities, and whether low mood continued beyond a particular spike. It cannot diagnose depression, determine suicide risk, or tell you which treatment to choose. A few useful observations are better than repeatedly rating your mood to make sure it is “normal.” [Tracking can become checking](/blog/when-an-ocd-app-becomes-a-compulsion) when it starts serving certainty instead of care.
+[Patterns](/get) can help you record broad changes between appointments: how much time OCD took, whether you avoided activities, and whether low mood continued beyond a particular spike. It cannot diagnose depression, determine suicide risk, or tell you which treatment to choose. A few useful observations are better than repeatedly rating your mood to make sure it is “normal.” [Tracking can become checking](/blog/when-an-ocd-app-becomes-a-compulsion) when it starts serving certainty instead of care.
 
 Both OCD and depression are worth bringing into the room. Neither has to be hidden behind the other.
 

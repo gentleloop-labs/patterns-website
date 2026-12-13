@@ -97,6 +97,8 @@ The searching was worse and easier to hide, because it is socially invisible and
 
 Stopping was miserable for about ten days and then unexpectedly quiet. The questions did not get answered. They just stopped needing to be.
 
+That twenty-minute fingerprint is often easier to see written down than remembered. [Patterns](/get), the app I build, can hold a quick note each time the urge to ask comes up, so the pattern has a chance to become visible.
+
 ## Sources
 
 - [International OCD Foundation: What is OCD?](https://iocdf.org/about-ocd/)

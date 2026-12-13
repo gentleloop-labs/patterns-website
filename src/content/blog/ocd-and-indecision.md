@@ -70,7 +70,7 @@ If this pattern is disrupting work, relationships, or everyday tasks, an [OCD-in
 
 It can help to describe a loop in one sentence: “I had enough information to choose, but I reread the same reviews for an hour because I wanted the doubt to disappear.” That gives a clinician or supporter more useful information than a perfect list of every option you considered.
 
-Patterns can hold a brief note about the trigger, the response, and what happened next. It cannot tell you which option is correct. Repeatedly editing the entry, checking a distress score, or asking the app to prove you made the right choice would turn it into another place to seek certainty. The point is to notice the pattern and return to the decision or the rest of your day, not to create a better-organized ritual.
+[Patterns](/get), the app we make, can hold a brief note about the trigger, the response, and what happened next. It cannot tell you which option is correct. Repeatedly editing the entry, checking a distress score, or asking the app to prove you made the right choice would turn it into another place to seek certainty. The point is to notice the pattern and return to the decision or the rest of your day, not to create a better-organized ritual.
 
 ## Sources
 

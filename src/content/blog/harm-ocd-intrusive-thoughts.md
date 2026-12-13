@@ -101,6 +101,8 @@ The thing that moved it was not being reassured. I had been reassured hundreds o
 
 The thoughts still show up occasionally. They just do not mean anything now, which took a long time to be true and is worth the work.
 
+If you would like a private place to write the thought down and leave it there, [Patterns](/get), the app I build, keeps entries on your phone with no account. It does not judge what you write. It simply gives the thought somewhere to rest that is not your head.
+
 ## Sources
 
 - [International OCD Foundation: Harm OCD and violent obsessions](https://iocdf.org/about-ocd/)

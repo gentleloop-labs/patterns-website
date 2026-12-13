@@ -117,6 +117,8 @@ The move that changed anything for me was not a better argument. It was doing th
 
 If these questions have become the thing you cannot put down, and the putting-down is what you are actually after, that pattern is worth describing to a clinician who knows OCD. You do not have to arrive with the right philosophical position. You have to arrive with what the question does to your day.
 
+If writing the question down makes it easier to set aside for a while, [Patterns](/get), the app I build, can hold a short note of what it pulled you into and what you did next. Over time, those notes can show the shape of the loop more clearly than the questions themselves.
+
 If the hopelessness feels more like wanting to be gone than like an unanswered problem, or if you might be in danger, seek urgent help from local emergency or crisis services rather than using an OCD article to evaluate it.
 
 ## Sources

@@ -65,7 +65,7 @@ The useful question is what job the activity has been given. Is this something y
 
 You do not need to monitor a break minute by minute. A broad observation may be enough: “I sat down to rest, remembered a conversation, and spent most of the hour replaying it.” That identifies the trigger, the response, and what was lost to the loop.
 
-If it is useful, Patterns can hold a brief note like that for later reflection or a therapy conversation. It cannot decide whether the thought was important, certify that you relaxed properly, or replace care from a professional. Recording and rereading the same moment repeatedly may itself become another certainty check. One note, or no note at all, is enough.
+If it is useful, [Patterns](/get), the app we make, can hold a brief note like that for later reflection or a therapy conversation. It cannot decide whether the thought was important, certify that you relaxed properly, or replace care from a professional. Recording and rereading the same moment repeatedly may itself become another certainty check. One note, or no note at all, is enough.
 
 You can also tell someone you trust, “Free time has been hard lately. I keep getting pulled into the same question.” They do not need to solve the question for you to understand that the break felt difficult. Our guide to [talking about OCD with someone you trust](/blog/talking-about-ocd-with-someone-you-trust) offers a way to start that conversation.
 

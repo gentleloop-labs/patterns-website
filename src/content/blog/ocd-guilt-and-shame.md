@@ -126,6 +126,8 @@ What I do now, when I remember to, is treat the intensity as a weather report. T
 
 If this pattern is costing you time, sleep, or the ability to be around people you care about, it is worth describing to a qualified professional in plain language: the thought or doubt, the feeling that follows, and what you do to make the feeling stop.
 
+Writing those three things down can be a gentle place to start. [Patterns](/get), the app I build, keeps notes like that private on your phone. A note does not need to settle the question to be useful. It only needs to make the pattern a little easier to see.
+
 ## Sources
 
 - [International OCD Foundation: What Is OCD?](https://iocdf.org/about-ocd/)

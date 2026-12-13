@@ -49,7 +49,7 @@ If you want to explain the impact to someone, a concrete sentence may help more 
 
 That does not mean you must tell a colleague, friend, or relative the content of every intrusive thought. Our guide to [talking about OCD with someone you trust](/blog/talking-about-ocd-with-someone-you-trust) covers choosing what to share. If you are seeking treatment, a qualified professional can also help you describe where time is going without asking you to create a perfect record first.
 
-A brief note in Patterns could preserve one example for that conversation: the situation, the response, and what it interrupted. You do not need to catalogue every lost minute. If tracking becomes a new way to measure whether you are “caught up,” stepping away from the app may be the more useful choice. Patterns is a private journal and tracker, not a clock for grading your recovery.
+A brief note in [Patterns](/get), the app I build, could preserve one example for that conversation: the situation, the response, and what it interrupted. You do not need to catalogue every lost minute. If tracking becomes a new way to measure whether you are “caught up,” stepping away from the app may be the more useful choice. Patterns is a private journal and tracker, not a clock for grading your recovery.
 
 ## A hard week is still only a week
 

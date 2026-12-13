@@ -60,7 +60,7 @@ Support from a partner or family member can help with appointments, rest, and or
 
 ## Use tracking as a brief record, not a verdict
 
-If a parent chooses to use Patterns, a short note might capture the trigger and response: “I pictured an accident, asked for reassurance twice, and avoided the routine task.” The app cannot assess infant safety, diagnose postpartum OCD, or replace perinatal care. Repeatedly reviewing entries to prove what a thought meant can pull the journal into the same loop.
+If a parent chooses to use [Patterns](/get), the app we make, a short note might capture the trigger and response: “I pictured an accident, asked for reassurance twice, and avoided the routine task.” The app cannot assess infant safety, diagnose postpartum OCD, or replace perinatal care. Repeatedly reviewing entries to prove what a thought meant can pull the journal into the same loop.
 
 The most useful next step for persistent or impairing symptoms is to tell a qualified healthcare professional about both the thoughts and the responses that follow. If there is any immediate safety concern, seek emergency care.
 

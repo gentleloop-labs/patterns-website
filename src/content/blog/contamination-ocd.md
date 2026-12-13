@@ -97,6 +97,8 @@ The exposure that broke it was drinking out of the mug. It took four weeks of bu
 
 The shelf took another month. It is not a fast process and it is not a heroic one. It is mostly just doing an uncomfortable small thing, again, on a Tuesday.
 
+If you are working up a list like the one above, [Patterns](/get), the app I build, can keep a short private note after each step: what you touched, what the urge asked for, and what you did. Looking back on those notes can make the slow progress easier to see.
+
 ## Sources
 
 - Rachman, S. (2004). Fear of contamination. *Behaviour Research and Therapy*, 42(11), 1227-1255.

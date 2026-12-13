@@ -110,6 +110,8 @@ What eventually helped was accepting that the question was not going to be answe
 
 The feeling came back within a few weeks of my stopping the search for it. I do not think that is a coincidence.
 
+If you notice yourself checking for the feeling, a short note of when it happened and what you did can say more than another round of checking. [Patterns](/get), the app I build, keeps that kind of note private, just for you.
+
 ## Sources
 
 - Doron, G., Derby, D. S., & Szepsenwol, O. (2014). Relationship obsessive compulsive disorder (ROCD): A conceptual framework. *Journal of Obsessive-Compulsive and Related Disorders*, 3(2), 169-180.

@@ -66,7 +66,7 @@ Families often end up completing checks, answering repeated questions, or reorga
 
 That means agreeing on small changes with the child and clinician, not abruptly refusing every request or forcing surprise exposures. Keep warmth and ordinary connection in the relationship. The child is dealing with distress, not choosing to be difficult.
 
-Patterns is a self-tracking tool; it is not a pediatric assessment or treatment plan. For a young person, a clinician and family should decide what, if anything, is useful to record. The most important next step is a qualified evaluation when the pattern is disrupting daily life.
+[Patterns](/get), the app we make, is a self-tracking tool; it is not a pediatric assessment or treatment plan. For a young person, a clinician and family should decide what, if anything, is useful to record. The most important next step is a qualified evaluation when the pattern is disrupting daily life.
 
 ## Sources
 

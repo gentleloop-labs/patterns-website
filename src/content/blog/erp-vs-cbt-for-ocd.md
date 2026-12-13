@@ -65,7 +65,7 @@ If you are looking for a therapist, the useful question is not "do you do CBT?" 
 
 A clinician trained in OCD will answer concretely. They will talk about hierarchies, about mental compulsions, about response prevention. A clinician who answers by talking generally about managing anxiety, challenging negative thoughts, or relaxation techniques is likely not the right fit for OCD, however good they are otherwise.
 
-The same applies to apps and self-help material. "CBT for anxiety" and "CBT with ERP for OCD" are meaningfully different products, and the label alone does not distinguish them. We wrote about how this shapes [what Patterns is and is not](/blog/is-patterns-a-cbt-app).
+The same applies to apps and self-help material. "CBT for anxiety" and "CBT with ERP for OCD" are meaningfully different products, and the label alone does not distinguish them. It is something I think about with Patterns, the app I build, and I wrote about [what Patterns is and is not](/blog/is-patterns-a-cbt-app).
 
 ## What this looks like from the inside
 

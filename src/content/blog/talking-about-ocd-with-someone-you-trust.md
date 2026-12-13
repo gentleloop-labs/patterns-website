@@ -88,6 +88,8 @@ You do not have to explain OCD in a single sitting. You might say just enough to
 
 The aim is connection, not perfect disclosure. A small, clear beginning counts.
 
+If it helps to gather your thoughts first, [Patterns](/get), the app we make, gives you a private place to note what you want to say. Entries stay on your device, so what you share, and when, is always your choice.
+
 ## Sources
 
 - [International OCD Foundation: Tips for Individuals and Family Members Disclosing OCD](https://iocdf.org/expert-opinions/expert-opinionsdear-loved-one-i-have-ocd-tips-for-individuals-and-family-members-about-disclosing-your-ocd/)

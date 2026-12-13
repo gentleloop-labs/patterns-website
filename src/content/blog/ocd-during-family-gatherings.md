@@ -59,6 +59,8 @@ That does not mean pretending the difficulty has vanished. It means the gatherin
 
 A visit may be messy, brief, enjoyable, uncomfortable, or all of those at once. No single gathering has to stand as a verdict on your recovery or on the people who care about you.
 
+If you would like to remember what was hard without replaying the whole day, [Patterns](/get), the app we make, can hold one short private note about it, so the rest of the visit has room to be remembered too.
+
 ## Sources
 
 - [NHS: Symptoms of obsessive-compulsive disorder](https://www.nhs.uk/mental-health/conditions/obsessive-compulsive-disorder-ocd/symptoms/)

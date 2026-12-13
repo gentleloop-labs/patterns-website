@@ -59,6 +59,8 @@ If a rule is becoming distressing or interfering with work, sleep, relationships
 
 The useful question is not “Am I doing this the normal number of times?” It is “What happens when the routine has to change, and what has the rule begun to take from me?”
 
+If you would like to notice when a routine had to change and what happened next, one short note in [Patterns](/get), the app we make, may be enough to start seeing the pattern.
+
 ## Sources
 
 - [International OCD Foundation: About OCD, including compulsions versus routines](https://iocdf.org/about-OCD/)

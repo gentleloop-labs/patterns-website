@@ -68,7 +68,7 @@ If the thought or the attempts to settle it are persistent, distressing, or disr
 
 When a clinician identifies an OCD pattern, [exposure and response prevention (ERP)](/erp) may help address repeated checking, avoidance, and reassurance. The [IOCDF treatment guide](https://iocdf.org/about-ocd/ocd-treatment-guide/erp/) describes assessment and planned practice with an OCD-trained therapist. The goal is not to make someone say a frightening thought is true or to test anyone's safety. It is to change the compulsive response to uncertainty in a safe, collaborative way.
 
-Patterns can help someone briefly note that a thought appeared and that they spent time checking their reaction. It cannot interpret the thought, certify someone's intentions, or replace care. Repeatedly logging the same event to prove it meant nothing could become another check; [our guide to using an OCD app without turning it into a compulsion](/blog/when-an-ocd-app-becomes-a-compulsion) covers that risk.
+[Patterns](/get), the app I build, can help someone briefly note that a thought appeared and that they spent time checking their reaction. It cannot interpret the thought, certify someone's intentions, or replace care. Repeatedly logging the same event to prove it meant nothing could become another check; [our guide to using an OCD app without turning it into a compulsion](/blog/when-an-ocd-app-becomes-a-compulsion) covers that risk.
 
 You can bring the question to a professional as a question. You do not have to arrive with a final answer about yourself.
 

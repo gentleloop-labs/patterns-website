@@ -88,6 +88,8 @@ The other thing: my mental compulsions were invisible to me for months. I would 
 
 If you are considering ERP and it sounds unbearable, that reaction is normal and it is not a verdict on whether you can do it. A therapist who knows OCD will start you somewhere you can actually stand. See [how to find an OCD therapist who understands ERP](/blog/how-to-find-an-ocd-therapist) for practical screening questions.
 
+Between sessions, [Patterns](/get), the app I build, can keep an exposure hierarchy and a short note of how each practice went, so there is something concrete to bring back to your therapist.
+
 ## Sources
 
 - [International OCD Foundation: Exposure and Response Prevention](https://iocdf.org/about-ocd/treatment/erp/)

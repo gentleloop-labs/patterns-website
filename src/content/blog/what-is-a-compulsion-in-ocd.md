@@ -83,7 +83,7 @@ These are conversation prompts, not a self-test. People can have OCD and also fa
 
 For a checking ritual, response prevention may involve leaving after an ordinary check and allowing the residual doubt to be there. For a mental ritual, it may mean noticing the urge to reconstruct an event and returning to an activity without completing the review. These are examples, not a prescription to skip safety checks or attempt a difficult exposure alone. Our guide to [finding an OCD therapist](/blog/how-to-find-an-ocd-therapist) can help when seeking care.
 
-If you use Patterns, a brief entry about the trigger and response can make the cycle easier to describe over time. Repeatedly editing the record until it feels complete can become another compulsion; [this guide](/blog/when-an-ocd-app-becomes-a-compulsion) explains how to notice that shift. The goal is a useful observation, not perfect certainty about every moment.
+If you use [Patterns](/get), the app we make, a brief entry about the trigger and response can make the cycle easier to describe over time. Repeatedly editing the record until it feels complete can become another compulsion; [this guide](/blog/when-an-ocd-app-becomes-a-compulsion) explains how to notice that shift. The goal is a useful observation, not perfect certainty about every moment.
 
 ## Sources
 

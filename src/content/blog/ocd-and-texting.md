@@ -49,7 +49,7 @@ Someone can spend a long time composing an important apology without performing 
 
 The [IOCDF's overview of OCD](https://iocdf.org/about-OCD/) emphasizes the function and context of repeated behavior. Is the reread adding useful information? Can the message be finished without a feeling of perfect certainty? Does each check lead to another question? These are ways to describe a pattern to a professional, not questions you must answer perfectly before sending anything.
 
-If you are tempted to document every message to prove which checks were “reasonable,” the record itself may become another check. A brief note about one recurring situation may be enough if you want to bring it to an assessment. Patterns can hold a private journal entry or OCD event record for later reflection, but it cannot decide whether a text was safe, whether the recipient is upset, or whether the action was a compulsion. You can [see the app](/get) if that kind of private note is useful; you are not required to track your conversations.
+If you are tempted to document every message to prove which checks were “reasonable,” the record itself may become another check. A brief note about one recurring situation may be enough if you want to bring it to an assessment. Patterns, the app we make, can hold a private journal entry or OCD event record for later reflection, but it cannot decide whether a text was safe, whether the recipient is upset, or whether the action was a compulsion. You can [see the app](/get) if that kind of private note is useful; you are not required to track your conversations.
 
 ## People matter more than a perfect reply
 

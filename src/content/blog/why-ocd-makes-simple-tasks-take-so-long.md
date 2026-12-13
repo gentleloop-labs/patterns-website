@@ -64,7 +64,7 @@ You do not need to answer these questions perfectly. In fact, repeatedly analysi
 
 If you want to describe this to someone else, a short example is often more useful than a precise total: “I finished the email, then reopened it six times because I was worried about one sentence.” That tells a supporter or clinician what happened after the task was essentially done.
 
-Patterns can help you note a trigger, the response that followed, and how it affected your day. One brief entry can reveal a recurring loop across different tasks. There is no need to log every thought or track every minute; doing so could turn observation into another ritual. The app does not decide whether a delay is OCD or tell you how quickly you should work.
+[Patterns](/get), the app we make, can help you note a trigger, the response that followed, and how it affected your day. One brief entry can reveal a recurring loop across different tasks. There is no need to log every thought or track every minute; doing so could turn observation into another ritual. The app does not decide whether a delay is OCD or tell you how quickly you should work.
 
 If the pattern is taking substantial time, causing distress, or interfering with daily life, consider discussing it with a qualified mental health professional. The [National Institute of Mental Health](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) describes OCD symptoms as time-consuming and disruptive, and recommends professional evaluation when help is needed. The often-cited hour-a-day criterion concerns the overall pattern; it is not a rule that makes a difficult five-minute task unimportant.
 

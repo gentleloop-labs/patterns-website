@@ -53,7 +53,7 @@ An OCD-informed assessment looks at the larger sequence: what prompted the doubt
 
 If you want to explain this experience to a therapist or someone you trust, you do not need to reconstruct the original moment perfectly. A short description of the *sequence* may be more useful: “I checked the door, remembered doing it, became unsure ten minutes later, returned, felt relief, then doubted again.”
 
-That sentence does not decide whether the first check was adequate. It shows why the next check felt necessary and why the relief did not last. If you use a journal such as [Patterns](/get), a brief note can preserve the sequence for a conversation without asking the app to settle whether you were safe. Repeatedly revising the entry until it feels certain can become another version of the loop.
+That sentence does not decide whether the first check was adequate. It shows why the next check felt necessary and why the relief did not last. If you use a journal such as [Patterns](/get), the app I build, a brief note can preserve the sequence for a conversation without asking the app to settle whether you were safe. Repeatedly revising the entry until it feels certain can become another version of the loop.
 
 [Exposure and response prevention (ERP)](/erp) is an established treatment for OCD that addresses compulsive responses within a plan made with a trained clinician. A blog cannot set the right checking rule for your home, work, or health. What it can do is name a frustrating experience: sometimes the answer is remembered, but OCD keeps demanding a feeling the answer cannot supply.
 

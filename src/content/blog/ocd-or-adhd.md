@@ -75,7 +75,7 @@ When seeking a therapist, ask whether they assess mental rituals and whether the
 
 Write down two or three concrete examples rather than trying to prove a diagnosis. Include what the task was, what interrupted it, what happened next, and whether the pattern also appeared in childhood or in other settings. For an OCD-shaped example, note any checking, reassurance, avoidance, or mental review. For a broader attention pattern, note where it shows up even when no obsession is present.
 
-Keep the record brief. Repeatedly auditing every past mistake for the "correct" label can itself become an unhelpful certainty exercise. Patterns can hold a few examples for discussion, but it cannot distinguish OCD from ADHD or diagnose either condition. A careful clinical assessment can.
+Keep the record brief. Repeatedly auditing every past mistake for the "correct" label can itself become an unhelpful certainty exercise. [Patterns](/get), the app we make, can hold a few examples for discussion, but it cannot distinguish OCD from ADHD or diagnose either condition. A careful clinical assessment can.
 
 ## Sources
 

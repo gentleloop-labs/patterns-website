@@ -63,7 +63,7 @@ If the pattern is persistent, time-consuming, distressing, or interfering with l
 
 When OCD is identified, [exposure and response prevention (ERP)](/erp) is an established treatment. The [IOCDF's ERP guide](https://iocdf.org/about-ocd/ocd-treatment-guide/erp/) describes planned work on the response to obsessions and discomfort with a trained therapist. The exact approach depends on the person; this article is not an exposure plan.
 
-Patterns can help record a brief sequence of trigger, feeling, response, and what happened next. It cannot tell you whether an emotion “counts” or diagnose OCD. If logging turns into repeatedly checking your reactions for proof, our guide to [when an OCD app becomes a compulsion](/blog/when-an-ocd-app-becomes-a-compulsion) may help you recognize that pattern.
+[Patterns](/get), the app I build, can help record a brief sequence of trigger, feeling, response, and what happened next. It cannot tell you whether an emotion “counts” or diagnose OCD. If logging turns into repeatedly checking your reactions for proof, our guide to [when an OCD app becomes a compulsion](/blog/when-an-ocd-app-becomes-a-compulsion) may help you recognize that pattern.
 
 You can ask for help with what is happening, even if you do not have the perfect word for how it feels.
 

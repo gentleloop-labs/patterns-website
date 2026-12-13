@@ -65,7 +65,7 @@ If the doubts and attempts to settle them are taking significant time or disrupt
 
 For OCD, [exposure and response prevention (ERP)](/erp) is a treatment that addresses the repeated response to uncertainty. The [IOCDF's ERP guide](https://iocdf.org/about-ocd/ocd-treatment-guide/erp/) describes planned practice with a therapist, including reducing compulsions. This article is an explanation, not an individual exposure plan. It does not ask anyone to neglect a real responsibility or ignore a genuine safety concern.
 
-If you use Patterns to notice a recurring sequence, a brief note about the doubt, the response, and what happened next may be enough. Logging can lose its usefulness if you repeatedly reopen an entry to prove what the thought meant. Our guide to [using an OCD app without turning it into a compulsion](/blog/when-an-ocd-app-becomes-a-compulsion) discusses that boundary.
+If you use [Patterns](/get), the app I build, to notice a recurring sequence, a brief note about the doubt, the response, and what happened next may be enough. Logging can lose its usefulness if you repeatedly reopen an entry to prove what the thought meant. Our guide to [using an OCD app without turning it into a compulsion](/blog/when-an-ocd-app-becomes-a-compulsion) discusses that boundary.
 
 What matters most does not need a perfect guarantee before you can take part in it. If this question keeps pulling you into checks, consider talking with someone trained to assess and treat OCD about the whole loop.
 

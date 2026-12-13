@@ -117,6 +117,8 @@ What I recognize in accounts of sensorimotor OCD is that demand, and the way ord
 
 If attention has stuck to a process you never used to manage, and the rest of the day is now a project of getting it off, that pattern is worth describing to a clinician who knows OCD. You do not have to arrive with a medical theory about the sensation. You have to arrive with what you do when you notice it.
 
+If it helps to see how often that happens, [Patterns](/get), the app I build, can hold a quick private note of what you noticed and what you did next. A brief note is usually enough to see the pattern.
+
 If a sensation is new, worsening, or would make a reasonable person seek care, seek care. If the hopelessness is about wanting to be gone, or you might be in danger, use local emergency or crisis services rather than an OCD article to evaluate it.
 
 ## Sources
