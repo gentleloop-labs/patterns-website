@@ -46,7 +46,7 @@ const staticEntries: Entry[] = [
       },
       {
         loc: `${links.site}assets/screens/android-delay.webp`,
-        title: 'Patterns for Android during a compulsion delay'
+        title: 'Patterns 2.0, the native Android app, during a compulsion delay'
       },
       {
         loc: `${links.site}assets/mockups/ybocs-app-ui-v1.png`,

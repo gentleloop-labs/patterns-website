@@ -47,13 +47,19 @@
     platform?: Platform;
   };
 
-  // iPhone and Android now ship on separate version lines: the iPhone app was
-  // rebuilt natively and is on 2.x, Android stays on 1.x. Items that only apply
+  // iPhone and Android ship on separate version lines: both were rebuilt
+  // natively for 2.0 but release on their own schedules. Items that only apply
   // to one app say so, so nobody on the other phone goes looking for them.
 
-  // Shipped in the current iPhone release (2.0) - kept expanded so the newest
-  // work reads first.
+  // Shipped in the current release (2.0) - kept expanded so the newest work
+  // reads first.
   const releasedRecent: Item[] = [
+    {
+      icon: Smartphone,
+      title: 'A native Android app',
+      platform: 'Android',
+      body: 'Patterns 2.0 on Android is rebuilt as a native app, with Material design throughout, the back gesture preview, and layouts that use the space on larger screens. Font size, TalkBack, dark theme, and Remove animations all apply automatically. Your entries, plans, and settings stay as they were, and nothing is uploaded during the update.'
+    },
     {
       icon: Smartphone,
       title: 'A native iPhone app',
@@ -270,7 +276,7 @@
       '@type': 'WebPage',
       name: 'Patterns roadmap - shipped, coming soon, and what\u2019s next',
       description:
-        'The Patterns roadmap: what the OCD and ERP app can do today, including the native iPhone app in 2.0, Calm Insights, six languages, Y-BOCS scores over time, and ERP tracks for specific OCD themes, what is being worked on next, and the ideas being considered after that.',
+        'The Patterns roadmap: what the OCD and ERP app can do today, including native iPhone and Android apps in 2.0, Calm Insights, six languages, Y-BOCS scores over time, and ERP tracks for specific OCD themes, what is being worked on next, and the ideas being considered after that.',
       url: `${links.site}roadmap`,
       isPartOf: { '@type': 'WebSite', name: 'Patterns', url: links.site }
     },
@@ -287,7 +293,7 @@
 
 <Seo
   title="Patterns Roadmap - Shipped, Coming Soon & What's Next"
-  description="The Patterns roadmap: what this OCD and ERP app can do today (a native iPhone app in 2.0, Calm Insights, six languages, ERP tools, private tracking), what is being worked on next, and the ideas being considered after that."
+  description="The Patterns roadmap: what this OCD and ERP app can do today (native iPhone and Android apps in 2.0, Calm Insights, six languages, ERP tools, private tracking), what is being worked on next, and the ideas being considered after that."
   path="roadmap"
   keywords="Patterns roadmap, OCD app roadmap, ERP app updates, Patterns Pro, OCD tracker features, coming soon"
   {jsonLd}

@@ -65,10 +65,10 @@
         <p class="eyebrow">On your phone</p>
         <h2 id="preview-title" class="title serif">The same Patterns, at home on each phone.</h2>
         <p class="subtitle">
-          On iPhone, Patterns {site.platforms.ios.shortVersion} was rebuilt from the ground up as a
-          native app, so it uses the controls, text sizes, and gestures you already know. On
-          Android, you get the same tools and the same privacy. The two apps look different. What
-          you can do in them does not.
+          In {site.platforms.ios.shortVersion}, Patterns was rebuilt from the ground up as a native
+          app on both iPhone and Android, so it uses the controls, text sizes, and gestures you
+          already know on your phone. The two apps look different. What you can do in them does
+          not.
         </p>
       </div>
     </AnimatedOnScroll>

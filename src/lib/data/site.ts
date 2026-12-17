@@ -20,12 +20,12 @@ export const brand = {
 export const site = {
   name: 'Patterns',
   /**
-   * The two apps ship on separate version lines: the iPhone app was rebuilt
-   * natively in Swift and jumped to 2.0, while Android stays on the Flutter
-   * 1.x line. Never quote one platform's version for the other.
+   * The two apps ship on separate version lines: both were rebuilt natively
+   * for 2.0 (iPhone in Swift, Android in Kotlin), but they release on their own
+   * schedules. Never quote one platform's version for the other.
    *
    * ios: keep in sync with MARKETING_VERSION in apple/ (2.0.1 = build 103).
-   * android: keep in sync with the version in pubspec.yaml.
+   * android: keep in sync with versionName in android-native/app/build.gradle.kts.
    */
   platforms: {
     ios: {
@@ -37,17 +37,17 @@ export const site = {
     },
     android: {
       name: 'Android',
-      version: '1.10.3',
-      shortVersion: '1.10',
+      version: '2.0.0',
+      shortVersion: '2.0',
       requires: 'Android 7.0 or later',
-      build: 'Built with Flutter'
+      build: 'Native app, written in Kotlin'
     }
   },
   /** Announced in the homepage hero; links to the release on the roadmap. */
   latestRelease: {
-    platform: 'iPhone',
+    platform: 'iPhone and Android',
     version: '2.0',
-    summary: 'Patterns 2.0: a native iPhone app',
+    summary: 'Patterns 2.0: native on iPhone and Android',
     href: '/roadmap#released'
   },
   /** Preferred host is the apex domain (no www). See website/README.md. */

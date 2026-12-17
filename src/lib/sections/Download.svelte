@@ -48,12 +48,11 @@
             <div>
               <h3 id="download-android">Android</h3>
               <p class="version">Version {android.version}</p>
-              <p class="soon">A native Android app is rolling out now</p>
             </div>
           </div>
           <p class="body">
-            The same tools and the same privacy promise, with light and dark themes and six
-            languages.
+            Rebuilt as a native app in {android.shortVersion}. Works with your phone settings: font
+            size, TalkBack, dark theme, and Remove animations.
           </p>
           <StoreButton store="play_store" placement="body" />
           <p class="requires">Requires {android.requires}</p>
@@ -143,15 +142,6 @@
     color: var(--text-secondary);
     font-size: 14px;
     font-variant-numeric: tabular-nums;
-  }
-
-  /* A quiet heads-up: the native rebuild reaches Play Store users in stages,
-     so most visitors will still get the version above for now. */
-  .soon {
-    margin: 6px 0 0;
-    color: var(--accent);
-    font-size: 13px;
-    font-style: italic;
   }
 
   .body {

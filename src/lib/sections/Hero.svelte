@@ -102,7 +102,7 @@
             <BrandIcon icon={siAndroid} size={18} color="currentColor" />
             Patterns for Android
           </h2>
-          <p class="version">Version {android.version}</p>
+          <p class="version">Version {android.version} · Native app</p>
           <p class="shows">See what has changed over weeks · One step done at a time</p>
           <StoreButton store="play_store" placement="hero" />
           <p class="requires">Requires {android.requires}</p>

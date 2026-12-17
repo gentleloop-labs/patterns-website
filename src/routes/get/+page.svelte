@@ -153,7 +153,7 @@
         <DeviceFrame
           platform="android"
           src="/assets/screens/android-delay.webp"
-          alt="Patterns on Android: a compulsion delay in progress, counting down with the words You're sitting with it"
+          alt="Patterns 2.0 on Android: a compulsion delay in progress, counting down with the words You're sitting with it"
         />
       </div>
 
