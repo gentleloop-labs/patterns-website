@@ -93,8 +93,8 @@
       }
     }}
   >
-    <span class="offer-full">Patterns Pro is 25% off until {proPricing.offerEnds}: {proPricing.currentUsd}, down from {proPricing.previousUsd}</span>
-    <span class="offer-short">Pro is 25% off until {proPricing.offerEnds}</span>
+    <span class="offer-full">Patterns Pro is more than 60% off until {proPricing.offerEnds}: {proPricing.currentUsd}, down from {proPricing.previousUsd}</span>
+    <span class="offer-short">Pro is over 60% off until {proPricing.offerEnds}</span>
     <span aria-hidden="true">→</span>
   </a>
   <ContentContainer>

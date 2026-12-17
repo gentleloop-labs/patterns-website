@@ -162,7 +162,7 @@
     {
       icon: Crown,
       title: 'Pro is $14.99 until 31 December',
-      body: 'For Christmas, Pro is $14.99 instead of $19.99 until the end of the year, and it is cheaper by about the same amount in every country. Your app store always shows your price. Still one payment, still lifetime, still no subscription. If you already own Pro, nothing changes and you pay nothing again.'
+      body: 'For Christmas, Pro is $14.99 instead of $39.99 until the end of the year. Your app store always shows your price. Still one payment, still lifetime, still no subscription. If you already own Pro, nothing changes and you pay nothing again.'
     },
     {
       icon: PenLine,

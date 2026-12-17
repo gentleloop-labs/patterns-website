@@ -25,7 +25,7 @@
   <ContentContainer>
     <div class="grid">
       <div class="copy">
-        <h2 id="offer-title" class="headline serif">Patterns Pro is 25% off for Christmas, until the end of the year.</h2>
+        <h2 id="offer-title" class="headline serif">Patterns Pro is more than 60% off for Christmas, until the end of the year.</h2>
 
         <div class="price-block">
           <p class="doodle-note">
