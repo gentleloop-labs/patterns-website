@@ -203,8 +203,9 @@
             <span class="once">one time</span>
           </p>
           <p class="was">
-            Down from <s>{proPricing.previousUsd}</s>. Prices vary by country, and your app
-            store always shows yours.
+            Down from <s>{proPricing.previousUsd}</s> until {proPricing.offerEnds}, then
+            {proPricing.afterOfferUsd}, still one time. Prices vary by country, and your app store
+            always shows yours.
           </p>
           <ul class="points">
             <li><Check size={16} strokeWidth={2} aria-hidden="true" /> Every Pro tool on this page</li>

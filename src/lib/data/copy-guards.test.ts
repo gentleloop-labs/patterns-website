@@ -154,6 +154,15 @@ describe('pricing claims', () => {
     }
   });
 
+  // From 1 January 2027 Pro is $24.99, one time. Anyone buying near the end
+  // of the sale should know what it costs afterwards, but only as a later
+  // one-time price, never in the offer bar.
+  it('says what Pro costs after the Christmas price', () => {
+    for (const source of [pricingAnswer, roadmapSource]) {
+      expect(source).toContain('From 1 January it is $24.99');
+    }
+  });
+
   // Indian pricing is set manually and is deliberately not advertised on the
   // site, so no page may quote a rupee figure.
   it('does not publish Indian pricing', () => {

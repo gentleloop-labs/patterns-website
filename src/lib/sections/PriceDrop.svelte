@@ -71,8 +71,9 @@
       </div>
 
       <p class="footnote">
-        US price shown. Your app store shows the price for your country. Already own Pro? Nothing
-        changes and you are never charged again.
+        US price shown. After {proPricing.offerEnds}, Pro is {proPricing.afterOfferUsd}, still one
+        time. Your app store shows the price for your country. Already own Pro? Nothing changes and
+        you are never charged again.
       </p>
     </AnimatedOnScroll>
   </ContentContainer>
