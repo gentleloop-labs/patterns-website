@@ -28,13 +28,49 @@
         );
       })();
     </script>
-    <!-- Fonts are self-hosted (Fontsource, imported in +layout.svelte). No
-         third-party font or analytics requests: a visit to an OCD page must
-         not be disclosed to anyone but this site's host. -->
+    <!-- Fonts are self-hosted (Fontsource, imported in +layout.svelte). -->
     <link rel="icon" type="image/png" sizes="64x64" href="%sveltekit.assets%/favicon.png?v=doodle-2" />
     <link rel="apple-touch-icon" href="%sveltekit.assets%/apple-touch-icon.png?v=doodle-2" />
     <link rel="manifest" href="%sveltekit.assets%/manifest.json?v=doodle-2" />
     <meta name="apple-itunes-app" content="app-id=6762611172, app-argument=https://patternsocd.com/" />
+    <!-- Google Analytics, deferred to the browser idle callback so it never
+         competes with content during initial load. Ad features are off. Keep
+         the "This website" section of the privacy page in step with this. -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      (function () {
+        var loaded = false;
+        var loadAnalytics = function () {
+          if (loaded) return;
+          loaded = true;
+          // Live site only: local builds, previews and the browser tests once
+          // sent thousands of fake visits to the real property. Events still
+          // queue in dataLayer there, which is what the tests read.
+          if (!/^(www\.)?patternsocd\.com$/.test(location.hostname)) return;
+          var s = document.createElement('script');
+          s.async = true;
+          s.src = 'https://www.googletagmanager.com/gtag/js?id=G-CGS962TNLY';
+          document.head.appendChild(s);
+          gtag('js', new Date());
+          gtag('config', 'G-CGS962TNLY', {
+            allow_google_signals: false,
+            allow_ad_personalization_signals: false
+          });
+        };
+        // Ad landing pages call this to pull the load forward: a store tap can
+        // happen before idle, and a same-tab navigation would discard the
+        // queued event along with the page.
+        window.__loadPatternsAnalytics = loadAnalytics;
+        if ('requestIdleCallback' in window) {
+          requestIdleCallback(loadAnalytics, { timeout: 4000 });
+        } else {
+          window.addEventListener('load', loadAnalytics);
+        }
+      })();
+    </script>
     <link
       rel="alternate"
       type="application/rss+xml"

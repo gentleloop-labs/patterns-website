@@ -65,11 +65,11 @@
     },
     {
       title: 'This website',
-      body: 'patternsocd.com does not use analytics, advertising, or tracking cookies, and it does not load fonts or scripts from other companies. Requests to the site pass through Cloudflare, which provides its DNS and network protection, and the pages are hosted on Vercel. Like any web host, both process your IP address and basic request details, such as the page requested and your browser type, to deliver pages and keep the service secure, and each keeps request logs for a limited period. Neither sets cookies on this site, and Patterns does not use these logs to analyse or identify visitors.'
+      body: 'patternsocd.com uses Google Analytics to understand how many people visit, which pages they read, how they found the site, and whether they tap a link such as a store button. It sets cookies in your browser, and Google receives details such as the address of the page you visit, the page you came from, your browser and device type, and your approximate location. Because this site is about OCD, the pages you visit may suggest an interest in OCD. Google signals and ad personalization are turned off in our Analytics tag. You can block Google Analytics with your browser settings, a content blocker, or Google\'s opt-out browser add-on, and the site will still work. This applies only to the website: the Patterns app does not include Google Analytics, and nothing you write in the app is sent to it. Requests to the site pass through Cloudflare, which provides its DNS and network protection, and the pages are hosted on Vercel. Like any web host, both process your IP address and basic request details, such as the page requested and your browser type, to deliver pages and keep the service secure, and each keeps request logs for a limited period. Patterns does not use these logs to analyse or identify visitors.'
     },
     {
       title: 'Website storage',
-      body: 'The website uses your browser\'s storage, not cookies, and nothing in it is sent to Patterns. It remembers your light or dark theme choice. For the current tab only, it keeps a campaign or creator referral code from the link you arrived through and where your last store button was heading, and these are cleared when you close the tab. The free SUDS rater and exposure hierarchy tools run entirely in your browser: what you type in them is never sent to Patterns or anyone else, is not saved unless you tick "Keep on this device", and is erased from the browser when you untick it or clear the list. You can also remove all of it by clearing this site\'s data in your browser settings.'
+      body: 'Apart from the Google Analytics cookies described above, the website keeps a few things in your browser\'s storage. It remembers your light or dark theme choice. For the current tab only, it keeps a campaign or creator referral code from the link you arrived through and where your last store button was heading, and these are cleared when you close the tab. The campaign or referral code may be included in the visit and button information sent to Google Analytics. The free SUDS rater and exposure hierarchy tools run entirely in your browser: what you type in them is never sent to Patterns or anyone else, is not saved unless you tick "Keep on this device", and is erased from the browser when you untick it or clear the list. You can also remove all of it by clearing this site\'s data in your browser settings.'
     },
     {
       title: 'Contact',
@@ -112,7 +112,7 @@
       <div class="policy">
         <header class="policy-head">
           <h2 class="serif">Privacy policy</h2>
-          <p class="updated">Last updated: December 12, 2026</p>
+          <p class="updated">Last updated: December 20, 2026</p>
         </header>
         <ol class="blocks">
           {#each policyBlocks as block, index (block.title)}

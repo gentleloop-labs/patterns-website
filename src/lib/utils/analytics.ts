@@ -2,15 +2,12 @@ import { getAttribution } from './attribution';
 import { getReferral } from './referral';
 
 /**
- * Website event layer.
+ * GA4 event transport.
  *
- * The site no longer loads Google Analytics or any other third-party tracker
- * (security and privacy audit, 2026-11-25): a visit to an OCD page must not be
- * disclosed to an ad-tech company. `window.gtag` is therefore never defined in
- * production and `logEvent` only records to the local debug log used by
- * /dev/analytics-qa. The event vocabulary is kept so a future first-party,
- * cookieless transport can be added in one place. Everything here is
- * best-effort and must never break a store link.
+ * `gtag` is defined inline in app.html and the tag script is loaded on idle, so
+ * `window.gtag` always exists (it queues into `dataLayer`) even before the
+ * script arrives. Everything here is best-effort: analytics being blocked must
+ * never break a store link.
  */
 
 type GtagValue = string | number | boolean;
