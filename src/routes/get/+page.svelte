@@ -20,7 +20,12 @@
   const platformScript =
     '(function(){var u=navigator.userAgent;var t=navigator.maxTouchPoints||0;' +
     "var p=/Android/.test(u)?'android':(/iPad|iPhone|iPod/.test(u)||(navigator.platform==='MacIntel'&&t>1&&matchMedia('(pointer: coarse)').matches))?'ios':'desktop';" +
-    "document.documentElement.setAttribute('data-platform',p);})();";
+    "var d=document.documentElement;d.setAttribute('data-platform',p);" +
+    // Fetch the one phone picture this visitor will see right away, instead of
+    // after the styles and layout are ready.
+    "var l=document.createElement('link');l.rel='preload';l.as='image';" +
+    "l.href='/assets/screens/'+(p==='android'?'android':'ios')+'-delay'+(d.dataset.theme==='light'?'-light':'')+'.webp';" +
+    'document.head.appendChild(l);})();';
 
   onMount(() => {
     // One-decision page: a store tap can beat the idle callback, and a same-tab

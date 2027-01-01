@@ -53,6 +53,8 @@ test.describe('/get landing page', () => {
       .locator('section.media')
       .evaluate((el) => getComputedStyle(el).overflowX);
     expect(overflowX).toBe('visible');
+    // A filter shadow depends on how much of the picture has loaded.
+    await expect(page.locator('section.media .device').first()).toHaveCSS('filter', 'none');
   });
 
   test('never hides a store button below the fold', async ({ page }) => {
