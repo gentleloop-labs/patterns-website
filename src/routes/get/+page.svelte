@@ -144,6 +144,7 @@
         <DeviceFrame
           platform="ios"
           src="/assets/screens/ios-delay.webp"
+          lightSrc="/assets/screens/ios-delay-light.webp"
           alt="Patterns 2.0 on iPhone: a compulsion delay in progress, counting down with the words You're sitting with it"
           loading="eager"
           fetchpriority="high"
@@ -153,6 +154,7 @@
         <DeviceFrame
           platform="android"
           src="/assets/screens/android-delay.webp"
+          lightSrc="/assets/screens/android-delay-light.webp"
           alt="Patterns 2.0 on Android: a compulsion delay in progress, counting down with the words You're sitting with it"
         />
       </div>
@@ -255,8 +257,14 @@
     justify-content: center;
     gap: 32px;
     width: 100%;
-    padding-top: 14px;
-    overflow: hidden;
+    /* Crop a tall phone at the bottom only: clipping the other sides cut its
+       soft shadow into a visible rectangle. The extra 50px above gives the
+       shadow room under the text, so taps there must pass through. */
+    margin-top: -50px;
+    padding-top: 64px;
+    overflow-x: visible;
+    overflow-y: clip;
+    pointer-events: none;
   }
 
   .shot {
@@ -419,7 +427,11 @@
          row next to the pitch and pushes the page into horizontal overflow. */
       width: auto;
       max-height: 74svh;
+      /* The phone is sized to fit here, so leave its shadow uncut all round. */
+      overflow: visible;
+      margin-top: 0;
       padding-top: 0;
+      pointer-events: auto;
       gap: 28px;
     }
 
@@ -479,7 +491,7 @@
     }
 
     .media {
-      padding-top: 8px;
+      padding-top: 58px;
     }
 
     .stores {

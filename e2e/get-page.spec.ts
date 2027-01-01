@@ -27,6 +27,34 @@ test.describe('/get landing page', () => {
     await expect(page.locator('img[alt*="compulsion delay"]:visible')).toHaveCount(1);
   });
 
+  for (const theme of ['light', 'dark'] as const) {
+    test(`shows the app in ${theme} mode when the system is ${theme}`, async ({ page }) => {
+      await page.emulateMedia({ colorScheme: theme });
+      const screens: string[] = [];
+      page.on('request', (request) => {
+        if (request.url().includes('/assets/screens/')) screens.push(request.url());
+      });
+      await page.goto('/get', { waitUntil: 'networkidle' });
+
+      const shot = page.locator('img[alt*="compulsion delay"]:visible');
+      await expect(shot).toHaveCount(1);
+      await expect(shot).toHaveAttribute(
+        'src',
+        theme === 'light' ? /-delay-light\.webp$/ : /-delay\.webp$/
+      );
+      // Only the phone on show is downloaded, not the other theme or platform.
+      expect(new Set(screens).size).toBe(1);
+    });
+  }
+
+  test('never cuts the phone shadow off at the sides', async ({ page }) => {
+    await page.goto('/get');
+    const overflowX = await page
+      .locator('section.media')
+      .evaluate((el) => getComputedStyle(el).overflowX);
+    expect(overflowX).toBe('visible');
+  });
+
   test('never hides a store button below the fold', async ({ page }) => {
     await page.goto('/get');
     expect(await isAboveFold(page, APP_STORE_LABEL)).toBe(true);
