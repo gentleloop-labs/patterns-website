@@ -3,6 +3,25 @@
   "outputDirectory": "build",
   "cleanUrls": true,
   "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/doodle",
+      "has": [{ "type": "header", "key": "user-agent", "value": ".*(iPhone|iPad|iPod).*" }],
+      "destination": "https://apps.apple.com/us/app/patterns-ocd-journaling/id6762611172?pt=128803580&ct=doodle&mt=8",
+      "permanent": false
+    },
+    {
+      "source": "/doodle",
+      "has": [{ "type": "header", "key": "user-agent", "value": ".*Android.*" }],
+      "destination": "https://play.google.com/store/apps/details?id=com.maskedsyntax.patterns&referrer=utm_source%3Dinstagram%26utm_medium%3Dsocial%26utm_campaign%3Ddoodle",
+      "permanent": false
+    },
+    {
+      "source": "/doodle",
+      "destination": "/get?utm_source=instagram&utm_medium=social&utm_campaign=doodle",
+      "permanent": false
+    }
+  ],
   "headers": [
     {
       "source": "/dev/(.*)",

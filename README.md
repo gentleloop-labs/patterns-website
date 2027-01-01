@@ -33,6 +33,20 @@ The first valid `ref` is kept in `sessionStorage` for the rest of the tab and
 stamped on `get_landing_view`, `app_store_click`, and `play_store_click` in GA4.
 Invalid or missing values leave the page behaving as it does today.
 
+## Instagram bio link
+
+`https://patternsocd.com/doodle` is the @patternsocd bio link. The redirects in
+`vercel.json` send iPhones and iPads to the App Store and Android phones to
+Google Play, both tagged `doodle`. Everything else, including iPads that report
+themselves as a Mac, goes to `/get`.
+
+- iOS results: App Store Connect > Analytics > Acquisition > Campaigns. Apple waits
+  at least 24 hours and hides campaigns with fewer than five first-time downloads.
+- Android results: Play Console's acquisition reports, campaign `doodle`.
+- GA4 only sees the visits that land on `/get`; direct hand-offs never load the site.
+
+The redirects run on Vercel only, so `npm run dev` and `npm run preview` return 404.
+
 ## Build
 
 ```bash
