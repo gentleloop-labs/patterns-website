@@ -345,7 +345,7 @@
   }
 
   .tool .tool-title {
-    scroll-margin-top: calc(var(--header-h) + 56px); /* clear the sticky header and offer bar */
+    scroll-margin-top: calc(var(--header-h) + 56px); /* clear the sticky header */
     margin: 0;
     font-family: var(--font-display);
     font-size: 28px;

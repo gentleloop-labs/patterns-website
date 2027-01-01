@@ -31,6 +31,14 @@ const pricingSource = readFileSync(
   'utf-8'
 );
 
+// Every other place that shows the price or used to announce a sale.
+const priceViews = [
+  'src/lib/components/Navbar.svelte',
+  'src/lib/sections/PriceDrop.svelte',
+  'src/routes/+page.svelte',
+  'src/routes/toolkit/+page.svelte'
+].map((path) => readFileSync(resolve(process.cwd(), path), 'utf-8'));
+
 const ybocsSource = readFileSync(
   resolve(process.cwd(), 'src/lib/sections/YbocsSpotlight.svelte'),
   'utf-8'
@@ -95,21 +103,13 @@ describe('pricing claims', () => {
     expect(pricingAnswer.toLowerCase()).not.toContain('free to download and use, with no');
   });
 
-  // Pro is $14.99 from 16 December 2026 to 31 December 2026 (Christmas price),
-  // down from its regular $39.99. The FAQ answers are rendered into FAQPage
-  // JSON-LD, so a stale figure here is a structured-data claim search engines
-  // repeat as the current price.
+  // Pro is $24.99, one time, from 1 January 2027. The FAQ answers are rendered
+  // into FAQPage JSON-LD, so a stale figure here is a structured-data claim
+  // search engines repeat as the current price.
   it('quotes the price people are charged today', () => {
-    expect(pricingAnswer).toContain('$14.99');
-  });
-
-  // $39.99 is now only ever the "was" half of the drop. It may still appear,
-  // but never as what someone would be charged if they bought Pro today.
-  it('only ever quotes $39.99 as the old price', () => {
+    expect(pricingSource).toContain("currentUsd: '$24.99'");
     for (const source of [pricingAnswer, roadmapSource]) {
-      expect(source).not.toMatch(/(?:is|costs|now)\s+\$39\.99/);
-      expect(source).not.toMatch(/goes to \$39\.99|rises to \$39\.99|going to \$39\.99/);
-      expect(source).not.toMatch(/before the \d{1,2}th|before then you keep/);
+      expect(source).toContain('$24.99');
     }
   });
 
@@ -133,33 +133,12 @@ describe('pricing claims', () => {
     expect(blogPosts.length).toBeGreaterThan(0);
   });
 
-  // $14.99 is back, but only as the one-time Christmas price, never as a
-  // yearly figure (the subscription guard above covers that), and never
-  // without its end date, because the sale ends on 31 December.
-  it('only quotes $14.99 with its end date', () => {
-    for (const source of [pricingAnswer, roadmapSource]) {
-      expect(source).toContain('$14.99');
-      expect(source).toContain('31 December');
-    }
-  });
-
-  // The drop is only legible if the site says what Pro used to cost, so the
-  // pages that quote a price must show both halves rather than silently
-  // swapping the number.
-  it('shows the drop rather than just the new number', () => {
-    for (const source of [pricingAnswer, roadmapSource]) {
-      expect(source).toContain('$39.99');
-      expect(source).toContain('$14.99');
-      expect(source).not.toContain('$19.99');
-    }
-  });
-
-  // From 1 January 2027 Pro is $24.99, one time. Anyone buying near the end
-  // of the sale should know what it costs afterwards, but only as a later
-  // one-time price, never in the offer bar.
-  it('says what Pro costs after the Christmas price', () => {
-    for (const source of [pricingAnswer, roadmapSource]) {
-      expect(source).toContain('From 1 January it is $24.99');
+  // The Christmas 2026 sale is over. Its price, its end date, and the figures
+  // Pro cost before must not linger anywhere that describes what Pro costs.
+  it('has no trace of an old price or the ended sale', () => {
+    for (const source of [pricingAnswer, roadmapSource, pricingSource, ...priceViews]) {
+      expect(source).not.toMatch(/\$(14|19|39)\.99/);
+      expect(source).not.toMatch(/31 December|% off|down from/i);
     }
   });
 

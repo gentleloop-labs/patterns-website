@@ -2,9 +2,7 @@
   import { page } from '$app/stores';
   import { goto } from '$app/navigation';
   import { theme } from '$lib/stores/theme';
-  import { proPricing } from '$lib/data/pricing';
   import { brand } from '$lib/data/site';
-  import { logEvent } from '$lib/utils/analytics';
   import ContentContainer from './ContentContainer.svelte';
   import { Download, Menu, X, Sun, Moon, ChevronDown } from 'lucide-svelte';
 
@@ -67,7 +65,6 @@
   function goHome() {
     mobileMenuOpen = false;
     if ($page.url.pathname === '/') {
-      // The top of the page, not #hero: the offer hero sits above it.
       window.scrollTo({ top: 0, behavior: 'smooth' });
     } else {
       goto('/');
@@ -82,21 +79,6 @@
 </script>
 
 <header class="navbar" class:scrolled>
-  <a
-    href="/#pricing"
-    class="offer-bar"
-    onclick={(e) => {
-      logEvent('offer_bar_click', { offer: 'pro_christmas_25_off' });
-      if ($page.url.pathname === '/') {
-        e.preventDefault();
-        scrollToSection('pricing');
-      }
-    }}
-  >
-    <span class="offer-full">Patterns Pro is more than 60% off until {proPricing.offerEnds}: {proPricing.currentUsd}, down from {proPricing.previousUsd}</span>
-    <span class="offer-short">Pro is over 60% off until {proPricing.offerEnds}</span>
-    <span aria-hidden="true">→</span>
-  </a>
   <ContentContainer>
     <nav class="nav-inner" aria-label="Main">
       <button type="button" class="brand" onclick={goHome}>
@@ -219,42 +201,6 @@
   .navbar.scrolled {
     backdrop-filter: blur(12px);
     background: color-mix(in srgb, var(--bg) 88%, transparent);
-  }
-
-  .offer-bar {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 6px;
-    height: 40px;
-    padding: 0 16px;
-    background: #ecc15a;
-    color: #1d1704;
-    font-size: 14px;
-    font-weight: 600;
-    text-decoration: underline;
-    text-underline-offset: 3px;
-    text-decoration-thickness: 1px;
-    white-space: nowrap;
-  }
-
-  .offer-bar:hover {
-    background: #f2cd70;
-    text-decoration-thickness: 2px;
-  }
-
-  .offer-short {
-    display: none;
-  }
-
-  @media (max-width: 520px) {
-    .offer-full {
-      display: none;
-    }
-
-    .offer-short {
-      display: inline;
-    }
   }
 
   .nav-inner {

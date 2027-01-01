@@ -55,10 +55,6 @@
           <p class="price">
             <span class="amount">{proPricing.currentUsd}</span>
             <span class="once">once</span>
-            <span class="was">
-              <span class="sr-only">Previously</span>
-              <s>{proPricing.previousUsd}</s>
-            </span>
           </p>
           <p class="plan-note">Everything in Patterns, plus structured ERP practice.</p>
           <ul>
@@ -71,9 +67,8 @@
       </div>
 
       <p class="footnote">
-        US price shown. After {proPricing.offerEnds}, Pro is {proPricing.afterOfferUsd}, still one
-        time. Your app store shows the price for your country. Already own Pro? Nothing changes and
-        you are never charged again.
+        US price shown. Your app store shows the price for your country. Already own Pro? Nothing
+        changes and you are never charged again.
       </p>
     </AnimatedOnScroll>
   </ContentContainer>
@@ -144,8 +139,7 @@
     letter-spacing: -0.02em;
   }
 
-  .once,
-  .was {
+  .once {
     color: var(--text-secondary);
     font-size: 14px;
   }
@@ -198,18 +192,6 @@
     color: var(--text-secondary);
     font-size: 13px;
     text-align: center;
-  }
-
-  .sr-only {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    padding: 0;
-    margin: -1px;
-    overflow: hidden;
-    clip: rect(0, 0, 0, 0);
-    white-space: nowrap;
-    border: 0;
   }
 
   @media (max-width: 699px) {
