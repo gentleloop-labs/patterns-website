@@ -68,7 +68,7 @@ The ritual works briefly. That is what teaches the loop.
 
 An unfinished feeling appears. Repeating or correcting reduces it. The brain learns that the discomfort required a response, so it produces the same alarm more quickly the next time. Relief becomes evidence for the compulsion, even though the compulsion is strengthening the need for relief.
 
-The standard for completion can then narrow. A movement that once needed repeating twice may need a particular rhythm. A message that once needed one reread may need five. More attention is directed toward detecting the exact moment of rightness, and that monitoring makes every small imperfection easier to notice.
+The standard for completion can then narrow. A movement that once needed repeating twice may need a particular rhythm. A message that once needed one reread may need five, a loop we look at in [OCD and rereading](/blog/ocd-and-rereading). More attention is directed toward detecting the exact moment of rightness, and that monitoring makes every small imperfection easier to notice.
 
 This is the same [OCD cycle](/ocd) seen in other themes. The trigger and emotion are slightly different, but the short-term relief still reinforces the ritual.
 

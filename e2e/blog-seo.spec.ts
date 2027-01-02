@@ -209,6 +209,11 @@ const newArticles = [
     slug: 'ocd-and-texting',
     title: 'OCD and Texting: When One Message Takes Too Long',
     contextualLink: '/blog/mental-review-ocd'
+  },
+  {
+    slug: 'ocd-and-rereading',
+    title: "OCD and Rereading: When You Can't Move Past a Sentence",
+    contextualLink: '/blog/just-right-ocd'
   }
 ];
 
